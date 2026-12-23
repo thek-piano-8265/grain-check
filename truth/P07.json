@@ -1,0 +1,376 @@
+{
+ "id": "P07",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Parsa",
+  "code": "99020200775",
+  "month": "November 2026",
+  "enrol_p": 81,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 1585,
+  "meals_u": 0,
+  "opening": 140.0,
+  "received": 300.0,
+  "used": 237.75,
+  "closing": 202.25,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "D. Kerketta"
+ },
+ "register": {
+  "school": "Govt Primary School, Parsa",
+  "code": "99020200775",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.8,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 70,
+    "meals_p": 70,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.5,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.35,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 70,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.35,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 70,
+    "meals_p": 70,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.5,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 77,
+    "meals_p": 76,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.4,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.35,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.8,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 75,
+    "meals_p": 73,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.95,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 73,
+    "meals_p": 73,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.95,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 74,
+    "meals_p": 73,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.95,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 76,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 67,
+    "meals_p": 66,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.9,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 78,
+    "meals_p": 78,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.7,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 77,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 68,
+    "meals_p": 68,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 75,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 68,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.05,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 76,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.1,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 76,
+    "meals_p": 76,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.4,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1585,
+   "meals_u": 0,
+   "rice": 237.75
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Parsa",
+  "code": "99020200775",
+  "month": "November 2026",
+  "last_closing": 140.0,
+  "opening": 140.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-271",
+    "kg": 300.0
+   }
+  ],
+  "used": 237.75,
+  "closing": 202.25
+ },
+ "challans": [
+  {
+   "no": "DC-271",
+   "date": "03-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Primary School, Parsa",
+   "code": "99020200775",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K9"
+  ],
+  "why": "Rice drawn at 150 g a child. A primary school is allowed 100 g."
+ }
+}

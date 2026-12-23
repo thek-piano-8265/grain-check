@@ -1,0 +1,376 @@
+{
+ "id": "P02",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Manjhi",
+  "code": "99020200229",
+  "month": "November 2026",
+  "enrol_p": 95,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 1871,
+  "meals_u": 0,
+  "opening": 104.0,
+  "received": 250.0,
+  "used": 187.1,
+  "closing": 139.9,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "L. Hansda"
+ },
+ "register": {
+  "school": "Govt Primary School, Manjhi",
+  "code": "99020200229",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 92,
+    "meals_p": 92,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.2,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 81,
+    "meals_p": 80,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.0,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 92,
+    "meals_p": 92,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.2,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 88,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 87,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 89,
+    "meals_p": 89,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.9,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 81,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 80,
+    "meals_p": 79,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.9,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 88,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 86,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 86,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 84,
+    "meals_p": 84,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.4,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 90,
+    "meals_p": 89,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.9,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 85,
+    "meals_p": 83,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.3,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 89,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 79,
+    "meals_p": 79,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.9,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 87,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 81,
+    "meals_p": 80,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.0,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 82,
+    "meals_p": 79,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.9,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 90,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1871,
+   "meals_u": 0,
+   "rice": 187.1
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Manjhi",
+  "code": "99020200229",
+  "month": "November 2026",
+  "last_closing": 104.0,
+  "opening": 104.0,
+  "receipts": [
+   {
+    "date": "04-11-2026",
+    "challan": "DC-221",
+    "kg": 250.0
+   }
+  ],
+  "used": 187.1,
+  "closing": 139.9
+ },
+ "challans": [
+  {
+   "no": "DC-221",
+   "date": "04-11-2026",
+   "kg": 250.0,
+   "bags": 5,
+   "school": "Govt Primary School, Manjhi",
+   "code": "99020200229",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K11"
+  ],
+  "why": "Closing rice is 27 kg less than the sum allows."
+ }
+}

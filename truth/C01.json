@@ -1,0 +1,374 @@
+{
+ "id": "C01",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Kesarpur",
+  "code": "99010100101",
+  "month": "November 2026",
+  "enrol_p": 92,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 1792,
+  "meals_u": 0,
+  "opening": 120.0,
+  "received": 300.0,
+  "used": 179.2,
+  "closing": 240.8,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "S. Kumari"
+ },
+ "register": {
+  "school": "Govt Primary School, Kesarpur",
+  "code": "99010100101",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 87,
+    "meals_p": 84,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.4,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 87,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 78,
+    "meals_p": 77,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.7,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 86,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 82,
+    "meals_p": 82,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.2,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 77,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.4,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 88,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 76,
+    "meals_p": 75,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.5,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 89,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 86,
+    "meals_p": 84,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.4,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 78,
+    "meals_p": 78,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.8,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 87,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 76,
+    "meals_p": 76,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.6,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 87,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.7,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 76,
+    "meals_p": 75,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.5,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 80,
+    "meals_p": 79,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.9,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 87,
+    "meals_p": 86,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.6,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 79,
+    "meals_p": 79,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.9,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 82,
+    "meals_p": 80,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.0,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1792,
+   "meals_u": 0,
+   "rice": 179.2
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Kesarpur",
+  "code": "99010100101",
+  "month": "November 2026",
+  "last_closing": 120.0,
+  "opening": 120.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-111",
+    "kg": 300.0
+   }
+  ],
+  "used": 179.2,
+  "closing": 240.8
+ },
+ "challans": [
+  {
+   "no": "DC-111",
+   "date": "03-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Primary School, Kesarpur",
+   "code": "99010100101",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Everything agrees."
+ }
+}

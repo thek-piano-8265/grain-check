@@ -1,0 +1,376 @@
+{
+ "id": "P03",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Chandwa",
+  "code": "99020200331",
+  "month": "November 2026",
+  "enrol_p": 84,
+  "enrol_u": 47,
+  "working_days": 22,
+  "meals_p": 1598,
+  "meals_u": 888,
+  "opening": 61.5,
+  "received": 300.0,
+  "used": 293.0,
+  "closing": 68.5,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "G. Minz"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Chandwa",
+  "code": "99020200331",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 81,
+    "meals_p": 81,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 14.7,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 41,
+    "meals_u": 39,
+    "rice": 12.75,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 73,
+    "meals_p": 71,
+    "present_u": 39,
+    "meals_u": 38,
+    "rice": 12.8,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 69,
+    "meals_p": 68,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 12.95,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 70,
+    "meals_p": 68,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 12.95,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 75,
+    "meals_p": 73,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 13.45,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 42,
+    "meals_u": 38,
+    "rice": 12.8,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 45,
+    "meals_u": 44,
+    "rice": 13.7,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 76,
+    "meals_p": 73,
+    "present_u": 40,
+    "meals_u": 38,
+    "rice": 13.0,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 42,
+    "meals_u": 41,
+    "rice": 13.35,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 71,
+    "meals_p": 70,
+    "present_u": 42,
+    "meals_u": 41,
+    "rice": 13.15,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 77,
+    "meals_p": 77,
+    "present_u": 39,
+    "meals_u": 39,
+    "rice": 13.55,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 76,
+    "meals_p": 74,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 14.0,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 76,
+    "meals_p": 76,
+    "present_u": 38,
+    "meals_u": 38,
+    "rice": 13.3,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 76,
+    "meals_p": 75,
+    "present_u": 40,
+    "meals_u": 38,
+    "rice": 13.2,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 73,
+    "meals_p": 73,
+    "present_u": 44,
+    "meals_u": 42,
+    "rice": 13.6,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 73,
+    "meals_p": 70,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 13.15,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 13.5,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 78,
+    "meals_p": 75,
+    "present_u": 41,
+    "meals_u": 40,
+    "rice": 13.5,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 76,
+    "meals_p": 74,
+    "present_u": 42,
+    "meals_u": 41,
+    "rice": 13.55,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 38,
+    "meals_u": 37,
+    "rice": 12.65,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 44,
+    "meals_u": 40,
+    "rice": 13.4,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1598,
+   "meals_u": 888,
+   "rice": 293.0
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Chandwa",
+  "code": "99020200331",
+  "month": "November 2026",
+  "last_closing": 111.5,
+  "opening": 61.5,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-231",
+    "kg": 300.0
+   }
+  ],
+  "used": 293.0,
+  "closing": 68.5
+ },
+ "challans": [
+  {
+   "no": "DC-231",
+   "date": "03-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Upper Primary School, Chandwa",
+   "code": "99020200331",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K10"
+  ],
+  "why": "October closed with 111.5 kg. November opens with 61.5 kg."
+ }
+}

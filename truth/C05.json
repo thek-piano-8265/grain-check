@@ -1,0 +1,374 @@
+{
+ "id": "C05",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Diara",
+  "code": "99010100549",
+  "month": "November 2026",
+  "enrol_p": 88,
+  "enrol_u": 51,
+  "working_days": 16,
+  "meals_p": 1244,
+  "meals_u": 688,
+  "opening": 131.0,
+  "received": 250.0,
+  "used": 227.6,
+  "closing": 153.4,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "N. Khatun"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Diara",
+  "code": "99010100549",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 85,
+    "meals_p": 85,
+    "present_u": 45,
+    "meals_u": 45,
+    "rice": 15.25,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 41,
+    "meals_u": 37,
+    "rice": 12.95,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 49,
+    "meals_u": 49,
+    "rice": 14.55,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 74,
+    "meals_p": 73,
+    "present_u": 47,
+    "meals_u": 46,
+    "rice": 14.2,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 77,
+    "meals_p": 77,
+    "present_u": 43,
+    "meals_u": 43,
+    "rice": 14.15,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 84,
+    "meals_p": 81,
+    "present_u": 43,
+    "meals_u": 42,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 84,
+    "meals_p": 83,
+    "present_u": 44,
+    "meals_u": 42,
+    "rice": 14.6,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 78,
+    "meals_p": 77,
+    "present_u": 45,
+    "meals_u": 44,
+    "rice": 14.3,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 80,
+    "meals_p": 80,
+    "present_u": 44,
+    "meals_u": 43,
+    "rice": 14.45,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 84,
+    "meals_p": 82,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 79,
+    "meals_p": 76,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 13.75,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 79,
+    "meals_p": 78,
+    "present_u": 48,
+    "meals_u": 44,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 83,
+    "meals_p": 83,
+    "present_u": 43,
+    "meals_u": 42,
+    "rice": 14.6,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 74,
+    "meals_p": 71,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 13.4,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 77,
+    "meals_p": 77,
+    "present_u": 45,
+    "meals_u": 43,
+    "rice": 14.15,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 76,
+    "meals_p": 75,
+    "present_u": 43,
+    "meals_u": 41,
+    "rice": 13.65,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1244,
+   "meals_u": 688,
+   "rice": 227.6
+  },
+  "corrections": [],
+  "legible": true,
+  "note": "School closed 16 to 21 Nov, flood relief camp in building. Block office informed."
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Diara",
+  "code": "99010100549",
+  "month": "November 2026",
+  "last_closing": 131.0,
+  "opening": 131.0,
+  "receipts": [
+   {
+    "date": "06-11-2026",
+    "challan": "DC-151",
+    "kg": 250.0
+   }
+  ],
+  "used": 227.6,
+  "closing": 153.4
+ },
+ "challans": [
+  {
+   "no": "DC-151",
+   "date": "06-11-2026",
+   "kg": 250.0,
+   "bags": 5,
+   "school": "Govt Upper Primary School, Diara",
+   "code": "99010100549",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Six closed days with a reason, and no meals on them. Unusual, not wrong."
+ }
+}

@@ -1,0 +1,376 @@
+{
+ "id": "P05",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Dighwara",
+  "code": "99020200553",
+  "month": "November 2026",
+  "enrol_p": 112,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 2231,
+  "meals_u": 0,
+  "opening": 84.0,
+  "received": 300.0,
+  "used": 223.1,
+  "closing": 160.9,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "H. Ansari"
+ },
+ "register": {
+  "school": "Govt Primary School, Dighwara",
+  "code": "99020200553",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 98,
+    "meals_p": 95,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.5,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 106,
+    "meals_p": 106,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.6,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 107,
+    "meals_p": 107,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.7,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 103,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 106,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 96,
+    "meals_p": 96,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.6,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 101,
+    "meals_p": 101,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.1,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 102,
+    "meals_p": 102,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 102,
+    "meals_p": 100,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.0,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 106,
+    "meals_p": 105,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.5,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 108,
+    "meals_p": 107,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.7,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 97,
+    "meals_p": 97,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.7,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 101,
+    "meals_p": 100,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.0,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 100,
+    "meals_p": 100,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.0,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 107,
+    "meals_p": 104,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.4,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 103,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 102,
+    "meals_p": 102,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 99,
+    "meals_p": 99,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.9,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 103,
+    "meals_p": 102,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 100,
+    "meals_p": 100,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.0,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 99,
+    "meals_p": 99,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.9,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 100,
+    "meals_p": 100,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.0,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2231,
+   "meals_u": 0,
+   "rice": 223.1
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Dighwara",
+  "code": "99020200553",
+  "month": "November 2026",
+  "last_closing": 84.0,
+  "opening": 84.0,
+  "receipts": [
+   {
+    "date": "04-11-2026",
+    "challan": "DC-251",
+    "kg": 300.0
+   }
+  ],
+  "used": 223.1,
+  "closing": 160.9
+ },
+ "challans": [
+  {
+   "no": "DC-251",
+   "date": "04-11-2026",
+   "kg": 350.0,
+   "bags": 7,
+   "school": "Govt Primary School, Dighwara",
+   "code": "99020200553",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K12"
+  ],
+  "why": "The depot delivered 350 kg. The school wrote down 300 kg."
+ }
+}

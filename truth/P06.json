@@ -1,0 +1,376 @@
+{
+ "id": "P06",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Garkha",
+  "code": "99020200664",
+  "month": "November 2026",
+  "enrol_p": 126,
+  "enrol_u": 72,
+  "working_days": 22,
+  "meals_p": 2745,
+  "meals_u": 1384,
+  "opening": 150.0,
+  "received": 450.0,
+  "used": 455.1,
+  "closing": 144.9,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "V. Rai"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Garkha",
+  "code": "99020200664",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 117,
+    "meals_p": 117,
+    "present_u": 65,
+    "meals_u": 64,
+    "rice": 21.3,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 115,
+    "meals_p": 115,
+    "present_u": 59,
+    "meals_u": 58,
+    "rice": 20.2,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 104,
+    "meals_p": 102,
+    "present_u": 65,
+    "meals_u": 65,
+    "rice": 19.95,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 115,
+    "meals_p": 115,
+    "present_u": 69,
+    "meals_u": 68,
+    "rice": 21.7,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 117,
+    "meals_p": 117,
+    "present_u": 67,
+    "meals_u": 67,
+    "rice": 21.75,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 116,
+    "meals_p": 113,
+    "present_u": 60,
+    "meals_u": 60,
+    "rice": 20.3,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 107,
+    "meals_p": 106,
+    "present_u": 67,
+    "meals_u": 66,
+    "rice": 20.5,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 110,
+    "meals_p": 107,
+    "present_u": 64,
+    "meals_u": 64,
+    "rice": 20.3,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 122,
+    "meals_p": 122,
+    "present_u": 67,
+    "meals_u": 65,
+    "rice": 21.95,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 106,
+    "meals_p": 106,
+    "present_u": 65,
+    "meals_u": 64,
+    "rice": 20.2,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 115,
+    "meals_p": 114,
+    "present_u": 61,
+    "meals_u": 60,
+    "rice": 20.4,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 119,
+    "meals_p": 118,
+    "present_u": 63,
+    "meals_u": 59,
+    "rice": 20.65,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 107,
+    "meals_p": 107,
+    "present_u": 60,
+    "meals_u": 58,
+    "rice": 19.4,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 111,
+    "meals_p": 110,
+    "present_u": 65,
+    "meals_u": 65,
+    "rice": 20.75,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 104,
+    "meals_p": 104,
+    "present_u": 59,
+    "meals_u": 57,
+    "rice": 18.95,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 117,
+    "meals_p": 117,
+    "present_u": 58,
+    "meals_u": 58,
+    "rice": 20.4,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 110,
+    "meals_p": 107,
+    "present_u": 69,
+    "meals_u": 69,
+    "rice": 21.05,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 119,
+    "meals_p": 119,
+    "present_u": 59,
+    "meals_u": 59,
+    "rice": 20.75,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 121,
+    "meals_p": 119,
+    "present_u": 63,
+    "meals_u": 63,
+    "rice": 21.35,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 104,
+    "meals_p": 104,
+    "present_u": 65,
+    "meals_u": 65,
+    "rice": 20.15,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 121,
+    "meals_p": 119,
+    "present_u": 69,
+    "meals_u": 68,
+    "rice": 22.1,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 120,
+    "meals_p": 117,
+    "present_u": 66,
+    "meals_u": 62,
+    "rice": 21.0,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2475,
+   "meals_u": 1384,
+   "rice": 455.1
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Garkha",
+  "code": "99020200664",
+  "month": "November 2026",
+  "last_closing": 150.0,
+  "opening": 150.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-261",
+    "kg": 450.0
+   }
+  ],
+  "used": 455.1,
+  "closing": 144.9
+ },
+ "challans": [
+  {
+   "no": "DC-261",
+   "date": "03-11-2026",
+   "kg": 450.0,
+   "bags": 9,
+   "school": "Govt Upper Primary School, Garkha",
+   "code": "99020200664",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K8"
+  ],
+  "why": "The claim asks for more meals than the register shows."
+ }
+}

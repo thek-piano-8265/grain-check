@@ -1,0 +1,6 @@
+_html/
+cases/_pages/
+__pycache__/
+HANDOFF.md
+fix_*.py
+docs/notice_full.txt

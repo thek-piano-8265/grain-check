@@ -1,0 +1,374 @@
+{
+ "id": "C02",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Tilwara",
+  "code": "99010100214",
+  "month": "November 2026",
+  "enrol_p": 118,
+  "enrol_u": 64,
+  "working_days": 22,
+  "meals_p": 2286,
+  "meals_u": 1223,
+  "opening": 164.5,
+  "received": 400.0,
+  "used": 412.05,
+  "closing": 152.45,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "R. Prasad"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Tilwara",
+  "code": "99010100214",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 105,
+    "meals_p": 103,
+    "present_u": 57,
+    "meals_u": 56,
+    "rice": 18.7,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 99,
+    "meals_p": 99,
+    "present_u": 61,
+    "meals_u": 60,
+    "rice": 18.9,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 102,
+    "meals_p": 99,
+    "present_u": 56,
+    "meals_u": 54,
+    "rice": 18.0,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 101,
+    "meals_p": 101,
+    "present_u": 58,
+    "meals_u": 58,
+    "rice": 18.8,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 114,
+    "meals_p": 114,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 19.35,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 98,
+    "meals_p": 95,
+    "present_u": 53,
+    "meals_u": 51,
+    "rice": 17.15,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 109,
+    "meals_p": 109,
+    "present_u": 58,
+    "meals_u": 58,
+    "rice": 19.6,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 97,
+    "meals_p": 97,
+    "present_u": 60,
+    "meals_u": 56,
+    "rice": 18.1,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 106,
+    "meals_p": 106,
+    "present_u": 61,
+    "meals_u": 60,
+    "rice": 19.6,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 114,
+    "meals_p": 114,
+    "present_u": 58,
+    "meals_u": 58,
+    "rice": 20.1,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 106,
+    "meals_p": 105,
+    "present_u": 57,
+    "meals_u": 53,
+    "rice": 18.45,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 112,
+    "meals_p": 111,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 19.05,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 104,
+    "meals_p": 103,
+    "present_u": 58,
+    "meals_u": 57,
+    "rice": 18.85,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 105,
+    "meals_p": 104,
+    "present_u": 57,
+    "meals_u": 53,
+    "rice": 18.35,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 110,
+    "meals_p": 110,
+    "present_u": 61,
+    "meals_u": 57,
+    "rice": 19.55,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 101,
+    "meals_p": 101,
+    "present_u": 60,
+    "meals_u": 59,
+    "rice": 18.95,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 109,
+    "meals_p": 109,
+    "present_u": 54,
+    "meals_u": 53,
+    "rice": 18.85,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 103,
+    "meals_p": 102,
+    "present_u": 57,
+    "meals_u": 55,
+    "rice": 18.45,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 100,
+    "meals_p": 99,
+    "present_u": 60,
+    "meals_u": 59,
+    "rice": 18.75,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 97,
+    "meals_p": 97,
+    "present_u": 53,
+    "meals_u": 52,
+    "rice": 17.5,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 98,
+    "meals_p": 98,
+    "present_u": 59,
+    "meals_u": 59,
+    "rice": 18.65,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 110,
+    "meals_p": 110,
+    "present_u": 53,
+    "meals_u": 49,
+    "rice": 18.35,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2286,
+   "meals_u": 1223,
+   "rice": 412.05
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Tilwara",
+  "code": "99010100214",
+  "month": "November 2026",
+  "last_closing": 164.5,
+  "opening": 164.5,
+  "receipts": [
+   {
+    "date": "04-11-2026",
+    "challan": "DC-121",
+    "kg": 400.0
+   }
+  ],
+  "used": 412.05,
+  "closing": 152.45
+ },
+ "challans": [
+  {
+   "no": "DC-121",
+   "date": "04-11-2026",
+   "kg": 400.0,
+   "bags": 8,
+   "school": "Govt Upper Primary School, Tilwara",
+   "code": "99010100214",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Two age groups, two rice norms, everything agrees."
+ }
+}

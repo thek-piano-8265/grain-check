@@ -1,0 +1,386 @@
+{
+ "id": "P13",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Nagra",
+  "code": "99020201347",
+  "month": "November 2026",
+  "enrol_p": 94,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 2010,
+  "meals_u": 0,
+  "opening": 85.5,
+  "received": 300.0,
+  "used": 201.0,
+  "closing": 184.5,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "O. Tudu"
+ },
+ "register": {
+  "school": "Govt Primary School, Nagra",
+  "code": "99020201347",
+  "month": "October 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Thu",
+    "present_p": 84,
+    "meals_p": 83,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.3,
+    "remark": ""
+   },
+   {
+    "date": 2,
+    "day": "Fri",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 3,
+    "day": "Sat",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 5,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Tue",
+    "present_p": 90,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Wed",
+    "present_p": 86,
+    "meals_p": 84,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.4,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Thu",
+    "present_p": 89,
+    "meals_p": 89,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.9,
+    "remark": ""
+   },
+   {
+    "date": 9,
+    "day": "Fri",
+    "present_p": 88,
+    "meals_p": 85,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.5,
+    "remark": ""
+   },
+   {
+    "date": 10,
+    "day": "Sat",
+    "present_p": 81,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 11,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 12,
+    "day": "Mon",
+    "present_p": 91,
+    "meals_p": 91,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.1,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Tue",
+    "present_p": 77,
+    "meals_p": 76,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.6,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Wed",
+    "present_p": 83,
+    "meals_p": 83,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.3,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Thu",
+    "present_p": 81,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 16,
+    "day": "Fri",
+    "present_p": 91,
+    "meals_p": 88,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.8,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Sat",
+    "present_p": 83,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 19,
+    "day": "Mon",
+    "present_p": 85,
+    "meals_p": 85,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.5,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 21,
+    "day": "Wed",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 22,
+    "day": "Thu",
+    "present_p": 81,
+    "meals_p": 80,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.0,
+    "remark": ""
+   },
+   {
+    "date": 23,
+    "day": "Fri",
+    "present_p": 91,
+    "meals_p": 90,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.0,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Sat",
+    "present_p": 79,
+    "meals_p": 77,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.7,
+    "remark": ""
+   },
+   {
+    "date": 25,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 26,
+    "day": "Mon",
+    "present_p": 82,
+    "meals_p": 82,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.2,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Tue",
+    "present_p": 81,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Wed",
+    "present_p": 91,
+    "meals_p": 91,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.1,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Thu",
+    "present_p": 84,
+    "meals_p": 81,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.1,
+    "remark": ""
+   },
+   {
+    "date": 30,
+    "day": "Fri",
+    "present_p": 84,
+    "meals_p": 84,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.4,
+    "remark": ""
+   },
+   {
+    "date": 31,
+    "day": "Sat",
+    "present_p": 80,
+    "meals_p": 80,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 8.0,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2010,
+   "meals_u": 0,
+   "rice": 201.0
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Nagra",
+  "code": "99020201347",
+  "month": "November 2026",
+  "last_closing": 85.5,
+  "opening": 85.5,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-331",
+    "kg": 300.0
+   }
+  ],
+  "used": 201.0,
+  "closing": 184.5
+ },
+ "challans": [
+  {
+   "no": "DC-331",
+   "date": "03-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Primary School, Nagra",
+   "code": "99020201347",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "RETURN",
+  "rules": [
+   "K3"
+  ],
+  "why": "October's register is filed with November's claim. The totals were copied across, so they agree."
+ }
+}

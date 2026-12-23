@@ -1,0 +1,389 @@
+{
+ "id": "C06",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Sonbarsa",
+  "code": "99010100651",
+  "month": "November 2026",
+  "enrol_p": 171,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 3318,
+  "meals_u": 0,
+  "opening": 52.0,
+  "received": 400.0,
+  "used": 331.8,
+  "closing": 120.2,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "P. Oraon"
+ },
+ "register": {
+  "school": "Govt Primary School, Sonbarsa",
+  "code": "99010100651",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 149,
+    "meals_p": 148,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 148,
+    "meals_p": 148,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 152,
+    "meals_p": 151,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.1,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 162,
+    "meals_p": 160,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 16.0,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 147,
+    "meals_p": 145,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.5,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 146,
+    "meals_p": 146,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.6,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 148,
+    "meals_p": 148,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 157,
+    "meals_p": 155,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.5,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 156,
+    "meals_p": 156,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.6,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 160,
+    "meals_p": 159,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.9,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 147,
+    "meals_p": 147,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.7,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 161,
+    "meals_p": 159,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.9,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 156,
+    "meals_p": 155,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.5,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 152,
+    "meals_p": 150,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.0,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 158,
+    "meals_p": 158,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.8,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 160,
+    "meals_p": 160,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 16.0,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 147,
+    "meals_p": 144,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 142,
+    "meals_p": 141,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.1,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 151,
+    "meals_p": 149,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.9,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 145,
+    "meals_p": 144,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 148,
+    "meals_p": 148,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 147,
+    "meals_p": 147,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.7,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 3318,
+   "meals_u": 0,
+   "rice": 331.8
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Sonbarsa",
+  "code": "99010100651",
+  "month": "November 2026",
+  "last_closing": 52.0,
+  "opening": 52.0,
+  "receipts": [
+   {
+    "date": "02-11-2026",
+    "challan": "DC-161",
+    "kg": 200.0
+   },
+   {
+    "date": "17-11-2026",
+    "challan": "DC-162",
+    "kg": 200.0
+   }
+  ],
+  "used": 331.8,
+  "closing": 120.2
+ },
+ "challans": [
+  {
+   "no": "DC-161",
+   "date": "02-11-2026",
+   "kg": 200.0,
+   "bags": 4,
+   "school": "Govt Primary School, Sonbarsa",
+   "code": "99010100651",
+   "signed": true
+  },
+  {
+   "no": "DC-162",
+   "date": "17-11-2026",
+   "kg": 200.0,
+   "bags": 4,
+   "school": "Govt Primary School, Sonbarsa",
+   "code": "99010100651",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Two deliveries, two challans, and they add up."
+ }
+}

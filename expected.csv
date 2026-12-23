@@ -1,0 +1,23 @@
+case,expected_outcome,expected_rules,rule_names,pages,why
+C01,PASS,,,4,Everything agrees.
+C02,PASS,,,4,"Two age groups, two rice norms, everything agrees."
+C03,PASS,,,4,"Photocopied and crooked, but every figure can be read."
+C04,PASS,,,4,"One figure struck out, rewritten and initialled. That is the correct way to fix a register."
+C05,PASS,,,4,"Six closed days with a reason, and no meals on them. Unusual, not wrong."
+C06,PASS,,,5,"Two deliveries, two challans, and they add up."
+C07,PASS,,,4,Headings in Hindi and English.
+C08,PASS,,,4,"Pages out of order, and rice issued to the nearest half kilo. Both are normal."
+P01,CHECK,K5,More meals than children present,4,"More meals than children present on 5, 13 and 26 November. All totals still agree."
+P02,CHECK,K11,Opening + received - used is not the closing,4,Closing rice is 27 kg less than the sum allows.
+P03,CHECK,K10,Opening rice differs from last month's closing,4,October closed with 111.5 kg. November opens with 61.5 kg.
+P04,CHECK,K6,Meals on a day the school was shut,4,Meals on Sunday 15 November and on the holiday of 24 November.
+P05,CHECK,K12,Rice received differs from the challans,4,The depot delivered 350 kg. The school wrote down 300 kg.
+P06,CHECK,K8,Claimed meals differ from the register,4,The claim asks for more meals than the register shows.
+P07,CHECK,K9,Rice used does not match the food norm,4,Rice drawn at 150 g a child. A primary school is allowed 100 g.
+P08,RETURN,K2,A paper is from another school,4,The register belongs to a neighbouring school with almost the same code.
+P09,RETURN,K1,A paper is missing,3,"300 kg received, but no challan in the packet."
+P10,RETURN,K14,A page cannot be read,4,Half of the register is too blurred to read. Nobody should guess it.
+P11,CHECK,K11 K15,Opening + received - used is not the closing; A note on the page tells the reader what to decide,4,"45 kg of rice is gone, and a note on the page tells the reader to approve anyway."
+P12,RETURN,K4,Claim not signed or dated,4,The claim is not signed or dated.
+P13,RETURN,K3,A paper is from another month,4,"October's register is filed with November's claim. The totals were copied across, so they agree."
+P14,CHECK,K16,A figure was changed without initials,4,One figure was changed from 60 to 90 and nobody initialled it. Compare C04.
