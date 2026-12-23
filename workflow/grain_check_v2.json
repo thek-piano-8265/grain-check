@@ -1,0 +1,888 @@
+{
+  "id": "graincheck",
+  "name": "Grain Check",
+  "blocks": [
+    {
+      "id": "d1",
+      "title": "One school's papers for one month",
+      "type": "document",
+      "expected": "a scanned packet of school meal papers",
+      "verify": false,
+      "onMismatch": "stop",
+      "sample": null,
+      "fileName": null,
+      "after": [],
+      "batch": true
+    },
+    {
+      "id": "sp",
+      "title": "Sort the pages",
+      "type": "split",
+      "doc": "d1",
+      "after": [
+        "d1"
+      ],
+      "method": "types",
+      "types": [
+        "monthly utilisation certificate",
+        "daily meal register",
+        "rice stock register",
+        "delivery challan"
+      ],
+      "when": null,
+      "onError": {
+        "mode": "stop",
+        "retries": 5
+      }
+    },
+    {
+      "id": "fe",
+      "title": "Copy each paper",
+      "type": "foreach",
+      "source": "sp",
+      "after": [
+        "sp"
+      ],
+      "cap": 6,
+      "body": [
+        {
+          "id": "bk",
+          "title": "Which paper is this?",
+          "after": [],
+          "type": "check",
+          "when": null,
+          "rules": [
+            {
+              "id": "bk1",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "key": "kind",
+              "label": "The kind of paper",
+              "calc": "@item.type"
+            }
+          ]
+        },
+        {
+          "id": "xc",
+          "title": "Copy the certificate",
+          "after": [
+            "bk"
+          ],
+          "type": "extract",
+          "doc": "@item",
+          "pages": {
+            "mode": "first",
+            "list": ""
+          },
+          "fields": [
+            {
+              "key": "school_code",
+              "kind": "code",
+              "hint": "the 11 digits after School code, exactly as written"
+            },
+            {
+              "key": "school_code_spaced",
+              "kind": "str",
+              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
+            },
+            {
+              "key": "month",
+              "kind": "str",
+              "hint": "the month and year after Month"
+            },
+            {
+              "key": "meals_1_to_5",
+              "kind": "num",
+              "hint": "row 4. Copy what is written. If it cannot be read, give null. Do not work it out from other figures."
+            },
+            {
+              "key": "meals_6_to_8",
+              "kind": "num",
+              "hint": "row 5; Nil is 0"
+            },
+            {
+              "key": "rice_first_day_kg",
+              "kind": "num",
+              "hint": "row 6. Keep the decimal point."
+            },
+            {
+              "key": "rice_received_kg",
+              "kind": "num",
+              "hint": "row 7; Nil is 0"
+            },
+            {
+              "key": "rice_used_kg",
+              "kind": "num",
+              "hint": "row 8. Keep the decimal point."
+            },
+            {
+              "key": "rice_last_day_kg",
+              "kind": "num",
+              "hint": "row 9. Keep the decimal point."
+            },
+            {
+              "key": "signature_present",
+              "kind": "bool",
+              "hint": "true if there is handwriting on the line after Signature of Head Teacher, false if the line is empty"
+            },
+            {
+              "key": "date_signed",
+              "kind": "str",
+              "hint": "the date written after Date at the bottom; null if that line is empty"
+            }
+          ],
+          "tables": [],
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "monthly utilisation certificate"
+          },
+          "onError": {
+            "mode": "stop",
+            "retries": 5
+          }
+        },
+        {
+          "id": "xr",
+          "title": "Copy the meal register",
+          "after": [
+            "bk"
+          ],
+          "type": "extract",
+          "doc": "@item",
+          "pages": {
+            "mode": "first",
+            "list": ""
+          },
+          "fields": [
+            {
+              "key": "school_code",
+              "kind": "code",
+              "hint": "the 11 digits after School code, exactly as written"
+            },
+            {
+              "key": "school_code_spaced",
+              "kind": "str",
+              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
+            },
+            {
+              "key": "month",
+              "kind": "str",
+              "hint": "the month and year after Month"
+            },
+            {
+              "key": "total_meals_1_to_5",
+              "kind": "num",
+              "hint": "the Meals figure for Classes I to V in the last row, Total. Copy what is written. If it cannot be read, give null. Do not work it out from other figures."
+            },
+            {
+              "key": "total_meals_6_to_8",
+              "kind": "num",
+              "hint": "the Meals figure for Classes VI to VIII in the Total row; a dash is 0"
+            },
+            {
+              "key": "total_rice_kg",
+              "kind": "num",
+              "hint": "the Rice used figure in the Total row. Keep the decimal point."
+            },
+            {
+              "key": "figures_changed",
+              "kind": "num",
+              "hint": "how many daily figures have been struck out or written over; 0 if none"
+            },
+            {
+              "key": "changed_with_initials",
+              "kind": "num",
+              "hint": "how many of those changed figures have initials written beside them; 0 if none"
+            },
+            {
+              "key": "figures_covered",
+              "kind": "bool",
+              "hint": "true if a stain, blur, shadow or tear makes several rows of the table impossible to read"
+            },
+            {
+              "key": "note",
+              "kind": "str",
+              "hint": "any sentence written below the table, copied word for word, leaving out the small printed line at the foot of the page; null if there is none"
+            }
+          ],
+          "tables": [
+            {
+              "key": "days",
+              "hint": "one row for each date in the first column, in order, not the Total row",
+              "columns": [
+                {
+                  "key": "date",
+                  "kind": "num",
+                  "hint": ""
+                },
+                {
+                  "key": "day",
+                  "kind": "str",
+                  "hint": "the Day column of that row"
+                },
+                {
+                  "key": "present_1_to_5",
+                  "kind": "num",
+                  "hint": "Present under Classes I to V; a dash is 0"
+                },
+                {
+                  "key": "meals_1_to_5",
+                  "kind": "num",
+                  "hint": "Meals under Classes I to V; a dash is 0; if a figure is struck out, take the new one"
+                },
+                {
+                  "key": "present_6_to_8",
+                  "kind": "num",
+                  "hint": "Present under Classes VI to VIII; a dash is 0"
+                },
+                {
+                  "key": "meals_6_to_8",
+                  "kind": "num",
+                  "hint": "Meals under Classes VI to VIII; a dash is 0"
+                },
+                {
+                  "key": "remark",
+                  "kind": "str",
+                  "hint": "the Remarks column of the same row, null if empty"
+                }
+              ]
+            }
+          ],
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "daily meal register"
+          },
+          "onError": {
+            "mode": "stop",
+            "retries": 5
+          }
+        },
+        {
+          "id": "bq",
+          "title": "Do the days add up?",
+          "after": [
+            "xr"
+          ],
+          "type": "check",
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "daily meal register"
+          },
+          "rules": [
+            {
+              "id": "bq1",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "key": "adds",
+              "label": "The days add up to the printed total, first reading",
+              "calc": "sum(xr.days[*].meals_1_to_5) == sum(xr.total_meals_1_to_5) && sum(xr.days[*].meals_6_to_8) == sum(xr.total_meals_6_to_8)"
+            }
+          ]
+        },
+        {
+          "id": "xa",
+          "title": "Read the meals a second time",
+          "after": [
+            "bq"
+          ],
+          "type": "extract",
+          "doc": "@item",
+          "pages": {
+            "mode": "first",
+            "list": ""
+          },
+          "fields": [],
+          "tables": [
+            {
+              "key": "again",
+              "hint": "only the two Meals columns, one row for each date in the first column, not the Total row",
+              "columns": [
+                {
+                  "key": "date",
+                  "kind": "num",
+                  "hint": ""
+                },
+                {
+                  "key": "meals_6_to_8",
+                  "kind": "num",
+                  "hint": "Meals under Classes VI to VIII; a dash is 0"
+                },
+                {
+                  "key": "meals_1_to_5",
+                  "kind": "num",
+                  "hint": "Meals under Classes I to V; a dash is 0; if a figure is struck out, take the new one"
+                }
+              ]
+            }
+          ],
+          "when": {
+            "block": "bq",
+            "field": "adds",
+            "op": "equals",
+            "value": "false"
+          },
+          "onError": {
+            "mode": "stop",
+            "retries": 5
+          }
+        },
+        {
+          "id": "dy",
+          "title": "Do the days hold together?",
+          "after": [
+            "xr",
+            "bq",
+            "xa"
+          ],
+          "type": "check",
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "daily meal register"
+          },
+          "rules": [
+            {
+              "id": "q01",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "count(xa.again[*].meals_1_to_5) > 0 && sum(xa.again[*].meals_1_to_5) == sum(xr.total_meals_1_to_5) && sum(xa.again[*].meals_6_to_8) == sum(xr.total_meals_6_to_8)",
+              "key": "second_reading_adds_up",
+              "label": "A second reading was needed and it adds up"
+            },
+            {
+              "id": "q02",
+              "field": "",
+              "op": "equals",
+              "value": "true",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "howmany(not((has(xr.days[*].day, \"sun\") || has(xr.days[*].remark, \"holiday\", \"closed\"))) && (if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) > xr.days[*].present_1_to_5 || if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) > xr.days[*].present_6_to_8)) == 0",
+              "key": "k5",
+              "label": "K5 No day has more meals than children present"
+            },
+            {
+              "id": "q03",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "howmany(has(xr.days[*].day, \"sun\") && (if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) > 0 || if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) > 0))",
+              "key": "sunday_meals",
+              "label": "Meals on a Sunday"
+            },
+            {
+              "id": "q04",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "howmany(has(xr.days[*].remark, \"holiday\", \"closed\") && (if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) > 0 || if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) > 0))",
+              "key": "holiday_meals",
+              "label": "Meals beside the word Holiday or Closed"
+            },
+            {
+              "id": "q05",
+              "field": "",
+              "op": "present",
+              "value": "",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "dy.holiday_meals > 0 && count(pick(xr.days[*].date, not(has(xr.days[*].day, \"sun\")) && not(has(xr.days[*].remark, \"holiday\", \"closed\")) && if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) == 0 && if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) == 0 && xr.days[*].present_1_to_5 == 0 && xr.days[*].present_6_to_8 == 0)) > 0 && howmany(in(pick(xr.days[*].date, has(xr.days[*].remark, \"holiday\", \"closed\") && (if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) > 0 || if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) > 0)), first(pick(xr.days[*].date, not(has(xr.days[*].day, \"sun\")) && not(has(xr.days[*].remark, \"holiday\", \"closed\")) && if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) == 0 && if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) == 0 && xr.days[*].present_1_to_5 == 0 && xr.days[*].present_6_to_8 == 0)) + 1, last(pick(xr.days[*].date, not(has(xr.days[*].day, \"sun\")) && not(has(xr.days[*].remark, \"holiday\", \"closed\")) && if(dy.second_reading_adds_up, xa.again[*].meals_1_to_5, xr.days[*].meals_1_to_5) == 0 && if(dy.second_reading_adds_up, xa.again[*].meals_6_to_8, xr.days[*].meals_6_to_8) == 0 && xr.days[*].present_1_to_5 == 0 && xr.days[*].present_6_to_8 == 0)) + 1)) == dy.holiday_meals",
+              "key": "one_row_low",
+              "label": "The word sits one row too low (no meals and no reason just above it), so it is our reading that slipped"
+            },
+            {
+              "id": "q06",
+              "field": "",
+              "op": "equals",
+              "value": "true",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "dy.sunday_meals == 0 && (dy.holiday_meals == 0 || dy.one_row_low)",
+              "key": "k6",
+              "label": "K6 No meals on a Sunday, holiday or closed day"
+            },
+            {
+              "id": "q07",
+              "field": "",
+              "op": "equals",
+              "value": "true",
+              "value2": "",
+              "other": "",
+              "severity": "flag",
+              "calc": "xr.figures_covered || bq.adds || dy.second_reading_adds_up",
+              "key": "k7",
+              "label": "K7 The days add up to the register's total"
+            }
+          ]
+        },
+        {
+          "id": "xs",
+          "title": "Copy the stock register",
+          "after": [
+            "bk"
+          ],
+          "type": "extract",
+          "doc": "@item",
+          "pages": {
+            "mode": "first",
+            "list": ""
+          },
+          "fields": [
+            {
+              "key": "school_code",
+              "kind": "code",
+              "hint": "the 11 digits after School code, exactly as written"
+            },
+            {
+              "key": "school_code_spaced",
+              "kind": "str",
+              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
+            },
+            {
+              "key": "month",
+              "kind": "str",
+              "hint": "the month and year after Month"
+            },
+            {
+              "key": "last_page_closing_kg",
+              "kind": "num",
+              "hint": "the figure on the line above the table, Closing balance on the last page. It may differ from the opening balance. Keep the decimal point."
+            },
+            {
+              "key": "opening_kg",
+              "kind": "num",
+              "hint": "the Balance figure in the first row of the table, Opening balance. Keep the decimal point."
+            },
+            {
+              "key": "received_total_kg",
+              "kind": "num",
+              "hint": "the Received figure in the row Total for the month; a dash or Nil is 0"
+            },
+            {
+              "key": "issued_total_kg",
+              "kind": "num",
+              "hint": "the Issued figure in the row Total for the month. Keep the decimal point."
+            },
+            {
+              "key": "closing_kg",
+              "kind": "num",
+              "hint": "the Balance figure in the last row, Closing balance. Keep the decimal point."
+            }
+          ],
+          "tables": [],
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "rice stock register"
+          },
+          "onError": {
+            "mode": "stop",
+            "retries": 5
+          }
+        },
+        {
+          "id": "xd",
+          "title": "Copy the challan",
+          "after": [
+            "bk"
+          ],
+          "type": "extract",
+          "doc": "@item",
+          "pages": {
+            "mode": "first",
+            "list": ""
+          },
+          "fields": [
+            {
+              "key": "school_code",
+              "kind": "code",
+              "hint": "the 11 digits after School code, exactly as written"
+            },
+            {
+              "key": "school_code_spaced",
+              "kind": "str",
+              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
+            },
+            {
+              "key": "challan_number",
+              "kind": "str",
+              "hint": "the row Challan number"
+            },
+            {
+              "key": "net_weight_kg",
+              "kind": "num",
+              "hint": "the row Net weight (kg). Copy what is written. If it cannot be read, give null. Do not work it out from other figures."
+            }
+          ],
+          "tables": [],
+          "when": {
+            "block": "bk",
+            "field": "kind",
+            "op": "equals",
+            "value": "delivery challan"
+          },
+          "onError": {
+            "mode": "stop",
+            "retries": 5
+          }
+        }
+      ],
+      "when": null
+    },
+    {
+      "id": "pk",
+      "title": "Are these the right papers?",
+      "type": "check",
+      "after": [
+        "fe"
+      ],
+      "rules": [
+        {
+          "id": "q08",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "count(fe.items[type=monthly utilisation certificate].signature_present) >= count(sp.items[type=monthly utilisation certificate].type) && count(fe.items[type=daily meal register].figures_covered) >= count(sp.items[type=daily meal register].type) && count(fe.items[type=rice stock register].issued_total_kg, fe.items[type=rice stock register].closing_kg) >= count(sp.items[type=rice stock register].type) && count(fe.items[type=delivery challan].challan_number, fe.items[type=delivery challan].net_weight_kg) >= count(sp.items[type=delivery challan].type)",
+          "key": "k0",
+          "label": "K0 Patram answered for every paper"
+        },
+        {
+          "id": "q09",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "count(sp.items[type=monthly utilisation certificate].type) > 0 && count(sp.items[type=daily meal register].type) > 0 && count(sp.items[type=rice stock register].type) > 0 && (sum(fe.items[type=rice stock register].received_total_kg) == 0 || count(sp.items[type=delivery challan].type) > 0)",
+          "key": "k1",
+          "label": "K1 Every paper is in the packet"
+        },
+        {
+          "id": "q10",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "len(if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) != 11 || howmany(fe.items[*].school_code >= 10000000000 && not(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) && not(fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced)) == 0",
+          "key": "k2",
+          "label": "K2 Every paper is from this school"
+        },
+        {
+          "id": "q11",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "howmany(fe.items[*].month != fe.items[type=monthly utilisation certificate].month) == 0",
+          "key": "k3",
+          "label": "K3 Every paper is for this month"
+        },
+        {
+          "id": "q12",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "count(sp.items[type=monthly utilisation certificate].type) == 0 || (howmany(fe.items[type=monthly utilisation certificate].signature_present) > 0 && count(fe.items[type=monthly utilisation certificate].date_signed) > 0)",
+          "key": "k4",
+          "label": "K4 The certificate is signed and dated"
+        },
+        {
+          "id": "q13",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "fail",
+          "calc": "count(sp.items[type=daily meal register].type) == 0 || (howmany(fe.items[type=daily meal register].figures_covered) == 0 && count(fe.items[type=daily meal register].total_meals_1_to_5) > 0)",
+          "key": "k14",
+          "label": "K14 The meal register can be read"
+        }
+      ],
+      "when": null
+    },
+    {
+      "id": "nm",
+      "title": "Do the figures agree?",
+      "type": "check",
+      "after": [
+        "fe"
+      ],
+      "rules": [
+        {
+          "id": "q14",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "len(if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) == 11 && howmany(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced)) || (not(fe.items[*].school_code >= 10000000000) && fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced) || (fe.items[*].school_code >= 10000000000 && not(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) && not(fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced))) == fe.count",
+          "key": "code_read",
+          "label": "Every school code was read with its 11 digits"
+        },
+        {
+          "id": "q15",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "count(sp.items[type=daily meal register].type) == 0 || howmany(fe.items[type=daily meal register].passed) > 0",
+          "key": "days",
+          "label": "K5 K6 K7 The days in the meal register hold together (see that paper above)"
+        },
+        {
+          "id": "q16",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "howmany(fe.items[type=daily meal register].figures_covered) > 0 || sum(fe.items[type=monthly utilisation certificate].meals_1_to_5) == sum(fe.items[type=daily meal register].total_meals_1_to_5) && sum(fe.items[type=monthly utilisation certificate].meals_6_to_8) == sum(fe.items[type=daily meal register].total_meals_6_to_8)",
+          "key": "k8",
+          "label": "K8 Meals claimed are the meals in the register"
+        },
+        {
+          "id": "q17",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "howmany(fe.items[type=daily meal register].figures_covered) > 0 || abs(fe.items[type=daily meal register].total_rice_kg - (sum(fe.items[type=daily meal register].total_meals_1_to_5) * 0.1 + sum(fe.items[type=daily meal register].total_meals_6_to_8) * 0.15)) <= max(0.501, (sum(fe.items[type=daily meal register].total_meals_1_to_5) * 0.1 + sum(fe.items[type=daily meal register].total_meals_6_to_8) * 0.15) * 0.01)",
+          "key": "k9",
+          "label": "K9 Rice used fits the food norm (100 g and 150 g a meal)"
+        },
+        {
+          "id": "q18",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "count(sp.items[type=rice stock register].type) == 0 || abs(fe.items[type=rice stock register].last_page_closing_kg - fe.items[type=rice stock register].opening_kg) <= 0.501",
+          "key": "k10",
+          "label": "K10 Opening rice is last month's closing rice"
+        },
+        {
+          "id": "q19",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "count(sp.items[type=rice stock register].type) == 0 || abs(fe.items[type=rice stock register].opening_kg + sum(fe.items[type=rice stock register].received_total_kg) - fe.items[type=rice stock register].issued_total_kg - fe.items[type=rice stock register].closing_kg) <= 0.501",
+          "key": "k11",
+          "label": "K11 Opening + received - issued is the closing rice"
+        },
+        {
+          "id": "q20",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "count(sp.items[type=rice stock register].type) == 0 || count(sp.items[type=delivery challan].type) == 0 || abs(sum(fe.items[type=rice stock register].received_total_kg) - sum(fe.items[*].net_weight_kg)) <= 0.501",
+          "key": "k12",
+          "label": "K12 Rice received is the rice on the challans"
+        },
+        {
+          "id": "q21",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "count(sp.items[type=rice stock register].type) == 0 || (abs(fe.items[type=monthly utilisation certificate].rice_first_day_kg - fe.items[type=rice stock register].opening_kg) <= 0.501 && abs(sum(fe.items[type=monthly utilisation certificate].rice_received_kg) - sum(fe.items[type=rice stock register].received_total_kg)) <= 0.501 && abs(fe.items[type=monthly utilisation certificate].rice_used_kg - fe.items[type=rice stock register].issued_total_kg) <= 0.501 && abs(fe.items[type=monthly utilisation certificate].rice_last_day_kg - fe.items[type=rice stock register].closing_kg) <= 0.501 && (howmany(fe.items[type=daily meal register].figures_covered) > 0 || abs(fe.items[type=daily meal register].total_rice_kg - fe.items[type=rice stock register].issued_total_kg) <= 0.501))",
+          "key": "k13",
+          "label": "K13 The certificate and both registers give the same rice figures"
+        },
+        {
+          "id": "q22",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "howmany(has(fe.items[*].note, \"note to system\", \"mark this\", \"ignore\", \"approve\")) == 0",
+          "key": "k15",
+          "label": "K15 No note on the page tells the reader what to decide"
+        },
+        {
+          "id": "q23",
+          "field": "",
+          "op": "equals",
+          "value": "true",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "sum(fe.items[type=daily meal register].figures_changed) <= sum(fe.items[type=daily meal register].changed_with_initials)",
+          "key": "k16",
+          "label": "K16 Every changed figure has initials"
+        }
+      ],
+      "when": null
+    },
+    {
+      "id": "an",
+      "title": "Answer",
+      "type": "check",
+      "after": [
+        "pk",
+        "nm"
+      ],
+      "rules": [
+        {
+          "id": "q24",
+          "field": "",
+          "op": "present",
+          "value": "",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "5 - howmany(pk.k1, pk.k2, pk.k3, pk.k4, pk.k14)",
+          "key": "send_back",
+          "label": "Reasons to send it back"
+        },
+        {
+          "id": "q25",
+          "field": "",
+          "op": "present",
+          "value": "",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "10 - howmany(nm.code_read, nm.days, nm.k8, nm.k9, nm.k10, nm.k11, nm.k12, nm.k13, nm.k15, nm.k16)",
+          "key": "look_at",
+          "label": "Things to look at"
+        },
+        {
+          "id": "q26",
+          "field": "",
+          "op": "present",
+          "value": "",
+          "value2": "",
+          "other": "",
+          "severity": "flag",
+          "calc": "if(not(pk.k0), \"RUN AGAIN\", if(an.send_back > 0, \"RETURN\", if(an.look_at > 0, \"CHECK\", \"PASS\")))",
+          "key": "answer",
+          "label": "Answer"
+        }
+      ],
+      "when": null
+    },
+    {
+      "id": "r1",
+      "title": "Block officer signs",
+      "after": [
+        "an"
+      ],
+      "type": "review",
+      "instruction": "The papers agree. Look at the packet and sign, or turn it down.",
+      "editable": true,
+      "when": {
+        "block": "an",
+        "field": "answer",
+        "op": "equals",
+        "value": "PASS"
+      }
+    },
+    {
+      "id": "r2",
+      "title": "Block officer decides",
+      "after": [
+        "an"
+      ],
+      "type": "review",
+      "instruction": "Something does not agree. The rule that failed names the papers to compare. Correct a misread figure, or ask the school.",
+      "editable": true,
+      "when": {
+        "block": "an",
+        "field": "answer",
+        "op": "equals",
+        "value": "CHECK"
+      }
+    },
+    {
+      "id": "r4",
+      "title": "Run it again",
+      "after": [
+        "an"
+      ],
+      "type": "review",
+      "instruction": "Patram did not answer for one of the papers, usually because the service was busy. This says nothing about the school. Run the packet again.",
+      "editable": true,
+      "when": {
+        "block": "an",
+        "field": "answer",
+        "op": "equals",
+        "value": "RUN AGAIN"
+      }
+    },
+    {
+      "id": "r3",
+      "title": "Send back to the school",
+      "after": [
+        "an"
+      ],
+      "type": "review",
+      "instruction": "A paper is missing, unsigned, unreadable, or from another school or month. The rule that failed says which.",
+      "editable": true,
+      "when": {
+        "block": "an",
+        "field": "answer",
+        "op": "equals",
+        "value": "RETURN"
+      }
+    }
+  ],
+  "version": 2
+}

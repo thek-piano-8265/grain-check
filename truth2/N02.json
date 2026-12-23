@@ -1,0 +1,374 @@
+{
+ "id": "N02",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Pipra",
+  "code": "99030302274",
+  "month": "November 2026",
+  "enrol_p": 104,
+  "enrol_u": 61,
+  "working_days": 22,
+  "meals_p": 2056,
+  "meals_u": 1142,
+  "opening": 171.5,
+  "received": 350.0,
+  "used": 376.9,
+  "closing": 144.6,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "Z. Alam"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Pipra",
+  "code": "99030302274",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 101,
+    "meals_p": 101,
+    "present_u": 57,
+    "meals_u": 55,
+    "rice": 18.35,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 93,
+    "meals_p": 93,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 17.25,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 88,
+    "meals_p": 85,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 16.45,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 100,
+    "meals_p": 99,
+    "present_u": 55,
+    "meals_u": 55,
+    "rice": 18.15,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 94,
+    "meals_p": 93,
+    "present_u": 49,
+    "meals_u": 49,
+    "rice": 16.65,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 88,
+    "meals_p": 87,
+    "present_u": 51,
+    "meals_u": 50,
+    "rice": 16.2,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 93,
+    "meals_p": 92,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 17.15,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 99,
+    "meals_p": 98,
+    "present_u": 58,
+    "meals_u": 56,
+    "rice": 18.2,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 91,
+    "meals_p": 91,
+    "present_u": 54,
+    "meals_u": 54,
+    "rice": 17.2,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 91,
+    "meals_p": 89,
+    "present_u": 54,
+    "meals_u": 54,
+    "rice": 17.0,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 90,
+    "meals_p": 90,
+    "present_u": 51,
+    "meals_u": 47,
+    "rice": 16.05,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 92,
+    "meals_p": 91,
+    "present_u": 55,
+    "meals_u": 54,
+    "rice": 17.2,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 49,
+    "meals_u": 45,
+    "rice": 16.25,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 97,
+    "meals_p": 96,
+    "present_u": 53,
+    "meals_u": 53,
+    "rice": 17.55,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 97,
+    "meals_p": 94,
+    "present_u": 51,
+    "meals_u": 51,
+    "rice": 17.05,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 52,
+    "meals_u": 50,
+    "rice": 17.0,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 94,
+    "meals_p": 94,
+    "present_u": 54,
+    "meals_u": 50,
+    "rice": 16.9,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 96,
+    "meals_p": 96,
+    "present_u": 50,
+    "meals_u": 50,
+    "rice": 17.1,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 98,
+    "meals_p": 97,
+    "present_u": 55,
+    "meals_u": 55,
+    "rice": 17.95,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 98,
+    "meals_p": 98,
+    "present_u": 54,
+    "meals_u": 50,
+    "rice": 17.3,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 97,
+    "meals_p": 96,
+    "present_u": 54,
+    "meals_u": 50,
+    "rice": 17.1,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 86,
+    "present_u": 55,
+    "meals_u": 55,
+    "rice": 16.85,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2056,
+   "meals_u": 1142,
+   "rice": 376.9
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Pipra",
+  "code": "99030302274",
+  "month": "November 2026",
+  "last_closing": 171.5,
+  "opening": 171.5,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-521",
+    "kg": 350.0
+   }
+  ],
+  "used": 376.9,
+  "closing": 144.6
+ },
+ "challans": [
+  {
+   "no": "DC-521",
+   "date": "03-11-2026",
+   "kg": 350.0,
+   "bags": 7,
+   "school": "Govt Upper Primary School, Pipra",
+   "code": "99030302274",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Two age groups. Half-kilo opening balance."
+ }
+}

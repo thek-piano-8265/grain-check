@@ -1,0 +1,389 @@
+{
+ "id": "N07",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Ghoghardiha",
+  "code": "99030307959",
+  "month": "November 2026",
+  "enrol_p": 158,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 3064,
+  "meals_u": 0,
+  "opening": 47.0,
+  "received": 450.0,
+  "used": 306.5,
+  "closing": 190.5,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "P. Tudu"
+ },
+ "register": {
+  "school": "Govt Primary School, Ghoghardiha",
+  "code": "99030307959",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 131,
+    "meals_p": 130,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.0,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 144,
+    "meals_p": 144,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 142,
+    "meals_p": 141,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.1,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 136,
+    "meals_p": 135,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.5,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 145,
+    "meals_p": 144,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 130,
+    "meals_p": 128,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 12.8,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 133,
+    "meals_p": 132,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.2,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 138,
+    "meals_p": 137,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.7,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 153,
+    "meals_p": 151,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 15.1,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 150,
+    "meals_p": 149,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.9,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 146,
+    "meals_p": 145,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.5,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 136,
+    "meals_p": 134,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.4,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 144,
+    "meals_p": 143,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.3,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 133,
+    "meals_p": 132,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.2,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 143,
+    "meals_p": 143,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.3,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 149,
+    "meals_p": 148,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.8,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 142,
+    "meals_p": 142,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.2,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 144,
+    "meals_p": 144,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.4,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 143,
+    "meals_p": 142,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 14.2,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 135,
+    "meals_p": 132,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.2,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 136,
+    "meals_p": 134,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.4,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 135,
+    "meals_p": 134,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 13.4,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 3064,
+   "meals_u": 0,
+   "rice": 306.4
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Ghoghardiha",
+  "code": "99030307959",
+  "month": "November 2026",
+  "last_closing": 47.0,
+  "opening": 47.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-571",
+    "kg": 200.0
+   },
+   {
+    "date": "19-11-2026",
+    "challan": "DC-572",
+    "kg": 250.0
+   }
+  ],
+  "used": 306.5,
+  "closing": 190.5
+ },
+ "challans": [
+  {
+   "no": "DC-571",
+   "date": "03-11-2026",
+   "kg": 200.0,
+   "bags": 4,
+   "school": "Govt Primary School, Ghoghardiha",
+   "code": "99030307959",
+   "signed": true
+  },
+  {
+   "no": "DC-572",
+   "date": "19-11-2026",
+   "kg": 250.0,
+   "bags": 5,
+   "school": "Govt Primary School, Ghoghardiha",
+   "code": "99030307959",
+   "signed": true
+  }
+ ],
+ "order": [
+  "register",
+  "challan",
+  "claim",
+  "challan",
+  "stock"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Two deliveries, pages shuffled, rice issued to the half kilo."
+ }
+}

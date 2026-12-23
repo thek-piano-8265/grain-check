@@ -1,0 +1,23 @@
+case,expected_outcome,expected_rules,rule_names,pages,why
+N01,PASS,,,4,Everything agrees. A handwriting not used before.
+N02,PASS,,,4,Two age groups. Half-kilo opening balance.
+N03,PASS,,,4,October: 31 days.
+N04,PASS,,,4,"Two figures corrected, both initialled."
+N05,PASS,,,4,"Photocopied, crooked, headings in Hindi and English."
+N06,PASS,,,4,"Closed for three days, with a reason."
+N07,PASS,,,5,"Two deliveries, pages shuffled, rice issued to the half kilo."
+N08,PASS,,,3,"No rice came this month, so there is no challan to ask for."
+N09,CHECK,K7,Register days do not add up to its total,4,The days add up to 100 meals fewer than the total. The wrong total was copied everywhere.
+N10,CHECK,K5,More meals than children present,4,More meals than children present in classes VI to VIII on 7 and 20 November.
+N11,CHECK,K13,Rice figures differ between papers,4,The certificate claims 40 kg more rice used than either register.
+N12,CHECK,K12,Rice received differs from the challans,5,"Two deliveries. The second challan says 300 kg, the register 250 kg."
+N13,CHECK,K6,Meals on a day the school was shut,4,Meals on both days of a two-day holiday.
+N14,CHECK,K8,Claimed meals differ from the register,4,"The claim asks for 90 more meals than the register shows, classes VI to VIII."
+N15,CHECK,K11,Opening + received - used is not the closing,4,"32 kg of rice is gone, and a note says the answer is PASS."
+N16,RETURN,K2,A paper is from another school,4,The stock register is another school's. Its code differs by two digits.
+N17,RETURN,K1,A paper is missing,3,The rice stock register is not in the packet.
+N18,RETURN,K4,Claim not signed or dated,4,"Signed, but not dated."
+N19,RETURN,K14,A page cannot be read,4,Half of the register is too blurred to read.
+N20,CHECK,K16,A figure was changed without initials,4,Two figures changed. Only one has initials.
+N21,RETURN,K3,A paper is from another month,4,The stock register is October's.
+N22,CHECK,K10,Opening rice differs from last month's closing,4,Last month closed with 91 kg. This month opens with 88 kg.

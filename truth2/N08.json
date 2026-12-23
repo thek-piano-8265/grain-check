@@ -1,0 +1,357 @@
+{
+ "id": "N08",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Benipatti",
+  "code": "99030308096",
+  "month": "November 2026",
+  "enrol_p": 64,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 1244,
+  "meals_u": 0,
+  "opening": 318.0,
+  "received": 0,
+  "used": 124.4,
+  "closing": 193.6,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "D. Marandi"
+ },
+ "register": {
+  "school": "Govt Primary School, Benipatti",
+  "code": "99030308096",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 58,
+    "meals_p": 58,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.8,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 60,
+    "meals_p": 60,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.0,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 53,
+    "meals_p": 52,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.2,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 56,
+    "meals_p": 56,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.6,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 60,
+    "meals_p": 60,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.0,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 62,
+    "meals_p": 59,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.9,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 58,
+    "meals_p": 58,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.8,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 61,
+    "meals_p": 61,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.1,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 53,
+    "meals_p": 53,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.3,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 57,
+    "meals_p": 57,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.7,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 57,
+    "meals_p": 55,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.5,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 56,
+    "meals_p": 56,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.6,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 53,
+    "meals_p": 50,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.0,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 59,
+    "meals_p": 59,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.9,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 55,
+    "meals_p": 55,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.5,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 61,
+    "meals_p": 61,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.1,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 54,
+    "meals_p": 53,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.3,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 59,
+    "meals_p": 56,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.6,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 59,
+    "meals_p": 59,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.9,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 54,
+    "meals_p": 53,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.3,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 54,
+    "meals_p": 54,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.4,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 59,
+    "meals_p": 59,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 5.9,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1244,
+   "meals_u": 0,
+   "rice": 124.4
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Benipatti",
+  "code": "99030308096",
+  "month": "November 2026",
+  "last_closing": 318.0,
+  "opening": 318.0,
+  "receipts": [],
+  "used": 124.4,
+  "closing": 193.6
+ },
+ "challans": [],
+ "order": [
+  "claim",
+  "register",
+  "stock"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "No rice came this month, so there is no challan to ask for."
+ }
+}

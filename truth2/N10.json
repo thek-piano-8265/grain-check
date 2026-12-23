@@ -1,0 +1,376 @@
+{
+ "id": "N10",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Phulparas",
+  "code": "99030310370",
+  "month": "November 2026",
+  "enrol_p": 79,
+  "enrol_u": 48,
+  "working_days": 22,
+  "meals_p": 1530,
+  "meals_u": 934,
+  "opening": 133.0,
+  "received": 300.0,
+  "used": 293.1,
+  "closing": 139.9,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "J. Beck"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Phulparas",
+  "code": "99030310370",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 68,
+    "meals_p": 67,
+    "present_u": 40,
+    "meals_u": 40,
+    "rice": 12.7,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 74,
+    "meals_p": 73,
+    "present_u": 45,
+    "meals_u": 45,
+    "rice": 14.05,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 74,
+    "meals_p": 71,
+    "present_u": 39,
+    "meals_u": 39,
+    "rice": 12.95,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 40,
+    "meals_u": 40,
+    "rice": 12.7,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 70,
+    "meals_p": 68,
+    "present_u": 40,
+    "meals_u": 39,
+    "rice": 12.65,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 72,
+    "meals_p": 69,
+    "present_u": 44,
+    "meals_u": 56,
+    "rice": 15.3,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 72,
+    "meals_p": 69,
+    "present_u": 43,
+    "meals_u": 41,
+    "rice": 13.05,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 40,
+    "meals_u": 38,
+    "rice": 12.8,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 67,
+    "meals_p": 64,
+    "present_u": 40,
+    "meals_u": 39,
+    "rice": 12.25,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 66,
+    "meals_p": 66,
+    "present_u": 39,
+    "meals_u": 38,
+    "rice": 12.3,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 75,
+    "meals_p": 75,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 14.1,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 42,
+    "meals_u": 41,
+    "rice": 13.35,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 45,
+    "meals_u": 41,
+    "rice": 13.05,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 66,
+    "meals_p": 66,
+    "present_u": 43,
+    "meals_u": 43,
+    "rice": 13.05,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 66,
+    "meals_p": 63,
+    "present_u": 41,
+    "meals_u": 56,
+    "rice": 14.7,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 71,
+    "meals_p": 70,
+    "present_u": 46,
+    "meals_u": 45,
+    "rice": 13.75,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 71,
+    "meals_p": 68,
+    "present_u": 44,
+    "meals_u": 43,
+    "rice": 13.25,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 73,
+    "meals_p": 72,
+    "present_u": 46,
+    "meals_u": 44,
+    "rice": 13.8,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 73,
+    "meals_p": 72,
+    "present_u": 39,
+    "meals_u": 38,
+    "rice": 12.9,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 77,
+    "meals_p": 77,
+    "present_u": 39,
+    "meals_u": 39,
+    "rice": 13.55,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 70,
+    "meals_p": 70,
+    "present_u": 43,
+    "meals_u": 43,
+    "rice": 13.45,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 13.4,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1530,
+   "meals_u": 934,
+   "rice": 293.1
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Phulparas",
+  "code": "99030310370",
+  "month": "November 2026",
+  "last_closing": 133.0,
+  "opening": 133.0,
+  "receipts": [
+   {
+    "date": "04-11-2026",
+    "challan": "DC-601",
+    "kg": 300.0
+   }
+  ],
+  "used": 293.1,
+  "closing": 139.9
+ },
+ "challans": [
+  {
+   "no": "DC-601",
+   "date": "04-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Upper Primary School, Phulparas",
+   "code": "99030310370",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K5"
+  ],
+  "why": "More meals than children present in classes VI to VIII on 7 and 20 November."
+ }
+}

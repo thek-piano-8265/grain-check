@@ -1,0 +1,385 @@
+{
+ "id": "N03",
+ "month": "October 2026",
+ "claim": {
+  "school": "Govt Primary School, Sahebganj",
+  "code": "99030303411",
+  "month": "October 2026",
+  "enrol_p": 77,
+  "enrol_u": 0,
+  "working_days": 24,
+  "meals_p": 1627,
+  "meals_u": 0,
+  "opening": 66.0,
+  "received": 250.0,
+  "used": 162.7,
+  "closing": 153.3,
+  "signed": true,
+  "signed_on": "01-11-2026",
+  "head": "I. Hembram"
+ },
+ "register": {
+  "school": "Govt Primary School, Sahebganj",
+  "code": "99030303411",
+  "month": "October 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Thu",
+    "present_p": 64,
+    "meals_p": 63,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.3,
+    "remark": ""
+   },
+   {
+    "date": 2,
+    "day": "Fri",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 3,
+    "day": "Sat",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 5,
+    "day": "Mon",
+    "present_p": 70,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Tue",
+    "present_p": 69,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Wed",
+    "present_p": 70,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Thu",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 9,
+    "day": "Fri",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   },
+   {
+    "date": 10,
+    "day": "Sat",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 11,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 12,
+    "day": "Mon",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Tue",
+    "present_p": 70,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Wed",
+    "present_p": 65,
+    "meals_p": 62,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.2,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Thu",
+    "present_p": 73,
+    "meals_p": 73,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.3,
+    "remark": ""
+   },
+   {
+    "date": 16,
+    "day": "Fri",
+    "present_p": 68,
+    "meals_p": 68,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.8,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Sat",
+    "present_p": 66,
+    "meals_p": 65,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.5,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 19,
+    "day": "Mon",
+    "present_p": 69,
+    "meals_p": 66,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.6,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 21,
+    "day": "Wed",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 22,
+    "day": "Thu",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 23,
+    "day": "Fri",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.1,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Sat",
+    "present_p": 69,
+    "meals_p": 68,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.8,
+    "remark": ""
+   },
+   {
+    "date": 25,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 26,
+    "day": "Mon",
+    "present_p": 69,
+    "meals_p": 66,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.6,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Tue",
+    "present_p": 63,
+    "meals_p": 60,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.0,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Wed",
+    "present_p": 65,
+    "meals_p": 62,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.2,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Thu",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   },
+   {
+    "date": 30,
+    "day": "Fri",
+    "present_p": 70,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 31,
+    "day": "Sat",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1627,
+   "meals_u": 0,
+   "rice": 162.7
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Sahebganj",
+  "code": "99030303411",
+  "month": "October 2026",
+  "last_closing": 66.0,
+  "opening": 66.0,
+  "receipts": [
+   {
+    "date": "06-10-2026",
+    "challan": "DC-531",
+    "kg": 250.0
+   }
+  ],
+  "used": 162.7,
+  "closing": 153.3
+ },
+ "challans": [
+  {
+   "no": "DC-531",
+   "date": "06-10-2026",
+   "kg": 250.0,
+   "bags": 5,
+   "school": "Govt Primary School, Sahebganj",
+   "code": "99030303411",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "oct": true,
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "October: 31 days."
+ }
+}

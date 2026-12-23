@@ -1,0 +1,391 @@
+{
+ "id": "N12",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Rajnagar",
+  "code": "99030312644",
+  "month": "November 2026",
+  "enrol_p": 121,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 2346,
+  "meals_u": 0,
+  "opening": 58.0,
+  "received": 450.0,
+  "used": 234.6,
+  "closing": 273.4,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "T. Khan"
+ },
+ "register": {
+  "school": "Govt Primary School, Rajnagar",
+  "code": "99030312644",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 116,
+    "meals_p": 116,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.6,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 100,
+    "meals_p": 97,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.7,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 104,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 105,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 106,
+    "meals_p": 105,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.5,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 103,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 117,
+    "meals_p": 115,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.5,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 102,
+    "meals_p": 102,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 100,
+    "meals_p": 99,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 9.9,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 109,
+    "meals_p": 106,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.6,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 115,
+    "meals_p": 114,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.4,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 111,
+    "meals_p": 109,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.9,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 103,
+    "meals_p": 103,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.3,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 105,
+    "meals_p": 104,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.4,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 109,
+    "meals_p": 108,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.8,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 106,
+    "meals_p": 106,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.6,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 116,
+    "meals_p": 116,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.6,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 108,
+    "meals_p": 108,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.8,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 105,
+    "meals_p": 105,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.5,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 110,
+    "meals_p": 110,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.0,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 112,
+    "meals_p": 112,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 11.2,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 103,
+    "meals_p": 102,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 10.2,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 2346,
+   "meals_u": 0,
+   "rice": 234.6
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Rajnagar",
+  "code": "99030312644",
+  "month": "November 2026",
+  "last_closing": 58.0,
+  "opening": 58.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-621",
+    "kg": 200.0
+   },
+   {
+    "date": "16-11-2026",
+    "challan": "DC-622",
+    "kg": 250.0
+   }
+  ],
+  "used": 234.6,
+  "closing": 273.4
+ },
+ "challans": [
+  {
+   "no": "DC-621",
+   "date": "03-11-2026",
+   "kg": 200.0,
+   "bags": 4,
+   "school": "Govt Primary School, Rajnagar",
+   "code": "99030312644",
+   "signed": true
+  },
+  {
+   "no": "DC-622",
+   "date": "16-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Primary School, Rajnagar",
+   "code": "99030312644",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K12"
+  ],
+  "why": "Two deliveries. The second challan says 300 kg, the register 250 kg."
+ }
+}

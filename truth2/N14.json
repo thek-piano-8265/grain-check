@@ -1,0 +1,376 @@
+{
+ "id": "N14",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Babubarhi",
+  "code": "99030314918",
+  "month": "November 2026",
+  "enrol_p": 99,
+  "enrol_u": 57,
+  "working_days": 22,
+  "meals_p": 1971,
+  "meals_u": 1180,
+  "opening": 140.0,
+  "received": 400.0,
+  "used": 360.6,
+  "closing": 179.4,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "V. Ekka"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Babubarhi",
+  "code": "99030314918",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 86,
+    "present_u": 51,
+    "meals_u": 49,
+    "rice": 15.95,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 47,
+    "meals_u": 46,
+    "rice": 16.4,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 92,
+    "meals_p": 89,
+    "present_u": 51,
+    "meals_u": 51,
+    "rice": 16.55,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 92,
+    "meals_p": 89,
+    "present_u": 52,
+    "meals_u": 52,
+    "rice": 16.7,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 50,
+    "meals_u": 46,
+    "rice": 15.0,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 82,
+    "meals_p": 81,
+    "present_u": 52,
+    "meals_u": 52,
+    "rice": 15.9,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 47,
+    "meals_u": 47,
+    "rice": 16.55,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 48,
+    "meals_u": 48,
+    "rice": 16.7,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 82,
+    "meals_p": 82,
+    "present_u": 53,
+    "meals_u": 52,
+    "rice": 16.0,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 94,
+    "meals_p": 94,
+    "present_u": 52,
+    "meals_u": 50,
+    "rice": 16.9,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 88,
+    "meals_p": 87,
+    "present_u": 48,
+    "meals_u": 47,
+    "rice": 15.75,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 91,
+    "meals_p": 90,
+    "present_u": 47,
+    "meals_u": 47,
+    "rice": 16.05,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 85,
+    "meals_p": 85,
+    "present_u": 48,
+    "meals_u": 48,
+    "rice": 15.7,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 91,
+    "meals_p": 91,
+    "present_u": 52,
+    "meals_u": 52,
+    "rice": 16.9,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 92,
+    "meals_p": 92,
+    "present_u": 54,
+    "meals_u": 54,
+    "rice": 17.3,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 94,
+    "meals_p": 94,
+    "present_u": 48,
+    "meals_u": 46,
+    "rice": 16.3,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 91,
+    "meals_p": 88,
+    "present_u": 52,
+    "meals_u": 52,
+    "rice": 16.6,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 90,
+    "meals_p": 89,
+    "present_u": 54,
+    "meals_u": 53,
+    "rice": 16.85,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 92,
+    "meals_p": 92,
+    "present_u": 48,
+    "meals_u": 48,
+    "rice": 16.4,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 86,
+    "meals_p": 86,
+    "present_u": 46,
+    "meals_u": 46,
+    "rice": 15.5,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 53,
+    "meals_u": 52,
+    "rice": 17.3,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 95,
+    "meals_p": 95,
+    "present_u": 53,
+    "meals_u": 52,
+    "rice": 17.3,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1971,
+   "meals_u": 1090,
+   "rice": 360.6
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Babubarhi",
+  "code": "99030314918",
+  "month": "November 2026",
+  "last_closing": 140.0,
+  "opening": 140.0,
+  "receipts": [
+   {
+    "date": "03-11-2026",
+    "challan": "DC-641",
+    "kg": 400.0
+   }
+  ],
+  "used": 360.6,
+  "closing": 179.4
+ },
+ "challans": [
+  {
+   "no": "DC-641",
+   "date": "03-11-2026",
+   "kg": 400.0,
+   "bags": 8,
+   "school": "Govt Upper Primary School, Babubarhi",
+   "code": "99030314918",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "CHECK",
+  "rules": [
+   "K8"
+  ],
+  "why": "The claim asks for 90 more meals than the register shows, classes VI to VIII."
+ }
+}

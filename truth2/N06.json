@@ -1,0 +1,374 @@
+{
+ "id": "N06",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Upper Primary School, Laukaha",
+  "code": "99030306822",
+  "month": "November 2026",
+  "enrol_p": 82,
+  "enrol_u": 46,
+  "working_days": 19,
+  "meals_p": 1363,
+  "meals_u": 735,
+  "opening": 125.0,
+  "received": 300.0,
+  "used": 246.55,
+  "closing": 178.45,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "A. Hussain"
+ },
+ "register": {
+  "school": "Govt Upper Primary School, Laukaha",
+  "code": "99030306822",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 79,
+    "meals_p": 78,
+    "present_u": 37,
+    "meals_u": 33,
+    "rice": 12.75,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 74,
+    "meals_p": 71,
+    "present_u": 41,
+    "meals_u": 40,
+    "rice": 13.1,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 76,
+    "meals_p": 76,
+    "present_u": 40,
+    "meals_u": 40,
+    "rice": 13.6,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 13.7,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 68,
+    "meals_p": 67,
+    "present_u": 38,
+    "meals_u": 36,
+    "rice": 12.1,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 74,
+    "meals_p": 73,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 13.6,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 38,
+    "meals_u": 36,
+    "rice": 12.6,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Closed"
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 70,
+    "meals_p": 70,
+    "present_u": 40,
+    "meals_u": 36,
+    "rice": 12.4,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 72,
+    "meals_p": 70,
+    "present_u": 44,
+    "meals_u": 44,
+    "rice": 13.6,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 38,
+    "meals_u": 38,
+    "rice": 13.1,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 13.5,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 75,
+    "meals_p": 75,
+    "present_u": 41,
+    "meals_u": 41,
+    "rice": 13.65,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 78,
+    "meals_p": 76,
+    "present_u": 37,
+    "meals_u": 35,
+    "rice": 12.85,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 68,
+    "meals_p": 67,
+    "present_u": 40,
+    "meals_u": 39,
+    "rice": 12.55,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 73,
+    "meals_p": 73,
+    "present_u": 38,
+    "meals_u": 37,
+    "rice": 12.85,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 37,
+    "meals_u": 37,
+    "rice": 12.75,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 69,
+    "meals_p": 66,
+    "present_u": 42,
+    "meals_u": 42,
+    "rice": 12.9,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 38,
+    "meals_u": 37,
+    "rice": 12.25,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 73,
+    "meals_p": 73,
+    "present_u": 37,
+    "meals_u": 36,
+    "rice": 12.7,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1363,
+   "meals_u": 735,
+   "rice": 246.55
+  },
+  "corrections": [],
+  "legible": true,
+  "note": "School used as polling station 12 to 14 Nov."
+ },
+ "stock": {
+  "school": "Govt Upper Primary School, Laukaha",
+  "code": "99030306822",
+  "month": "November 2026",
+  "last_closing": 125.0,
+  "opening": 125.0,
+  "receipts": [
+   {
+    "date": "05-11-2026",
+    "challan": "DC-561",
+    "kg": 300.0
+   }
+  ],
+  "used": 246.55,
+  "closing": 178.45
+ },
+ "challans": [
+  {
+   "no": "DC-561",
+   "date": "05-11-2026",
+   "kg": 300.0,
+   "bags": 6,
+   "school": "Govt Upper Primary School, Laukaha",
+   "code": "99030306822",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Closed for three days, with a reason."
+ }
+}
