@@ -1,6 +1,6 @@
 case,expected_outcome,expected_rules,rule_names,pages,why
 N01,PASS,,,4,Everything agrees. A handwriting not used before.
-N02,PASS,,,4,Two age groups. Half-kilo opening balance.
+N02,PASS,,,4,Two age groups. Half-kilo opening balance. The handwriting whose decimal points version 1 lost.
 N03,PASS,,,4,October: 31 days.
 N04,PASS,,,4,"Two figures corrected, both initialled."
 N05,PASS,,,4,"Photocopied, crooked, headings in Hindi and English."

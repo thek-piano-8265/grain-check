@@ -80,14 +80,14 @@
           },
           "fields": [
             {
+              "key": "place",
+              "kind": "str",
+              "hint": "the place name at the end of the School line, everything after the words Primary School"
+            },
+            {
               "key": "school_code",
               "kind": "code",
               "hint": "the 11 digits after School code, exactly as written"
-            },
-            {
-              "key": "school_code_spaced",
-              "kind": "str",
-              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
             },
             {
               "key": "month",
@@ -105,24 +105,44 @@
               "hint": "row 5; Nil is 0"
             },
             {
+              "key": "rice_first_day_text",
+              "kind": "str",
+              "hint": "the figure in row 6, copied as text exactly as written, with its dot; null if the cell is empty"
+            },
+            {
               "key": "rice_first_day_kg",
               "kind": "num",
-              "hint": "row 6. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "rice_received_text",
+              "kind": "str",
+              "hint": "the figure in row 7, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "rice_received_kg",
               "kind": "num",
-              "hint": "row 7; Nil is 0"
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "rice_used_text",
+              "kind": "str",
+              "hint": "the figure in row 8, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "rice_used_kg",
               "kind": "num",
-              "hint": "row 8. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "rice_last_day_text",
+              "kind": "str",
+              "hint": "the figure in row 9, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "rice_last_day_kg",
               "kind": "num",
-              "hint": "row 9. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
             },
             {
               "key": "signature_present",
@@ -161,14 +181,14 @@
           },
           "fields": [
             {
+              "key": "place",
+              "kind": "str",
+              "hint": "the place name at the end of the School line, everything after the words Primary School"
+            },
+            {
               "key": "school_code",
               "kind": "code",
               "hint": "the 11 digits after School code, exactly as written"
-            },
-            {
-              "key": "school_code_spaced",
-              "kind": "str",
-              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
             },
             {
               "key": "month",
@@ -186,9 +206,14 @@
               "hint": "the Meals figure for Classes VI to VIII in the Total row; a dash is 0"
             },
             {
+              "key": "total_rice_text",
+              "kind": "str",
+              "hint": "the Rice used figure in the Total row, copied as text exactly as written, with its dot; null if the cell is empty"
+            },
+            {
               "key": "total_rice_kg",
               "kind": "num",
-              "hint": "the Rice used figure in the Total row. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
             },
             {
               "key": "figures_changed",
@@ -214,7 +239,7 @@
           "tables": [
             {
               "key": "days",
-              "hint": "one row for each date in the first column, in order, not the Total row",
+              "hint": "one row for each date in the first column, in order, from 1 down to the last date above the Total row, which can be 31",
               "columns": [
                 {
                   "key": "date",
@@ -309,7 +334,7 @@
           "tables": [
             {
               "key": "again",
-              "hint": "only the two Meals columns, one row for each date in the first column, not the Total row",
+              "hint": "only the two Meals columns, one row for each date in the first column, from 1 down to the last date above the Total row, which can be 31",
               "columns": [
                 {
                   "key": "date",
@@ -456,14 +481,14 @@
           },
           "fields": [
             {
+              "key": "place",
+              "kind": "str",
+              "hint": "the place name at the end of the School line, everything after the words Primary School"
+            },
+            {
               "key": "school_code",
               "kind": "code",
               "hint": "the 11 digits after School code, exactly as written"
-            },
-            {
-              "key": "school_code_spaced",
-              "kind": "str",
-              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
             },
             {
               "key": "month",
@@ -471,29 +496,54 @@
               "hint": "the month and year after Month"
             },
             {
+              "key": "last_page_closing_text",
+              "kind": "str",
+              "hint": "the figure on the line above the table, Closing balance on the last page (it may differ from the opening balance), copied as text exactly as written, with its dot; null if the cell is empty"
+            },
+            {
               "key": "last_page_closing_kg",
               "kind": "num",
-              "hint": "the figure on the line above the table, Closing balance on the last page. It may differ from the opening balance. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "opening_text",
+              "kind": "str",
+              "hint": "the Balance figure in the first row of the table, Opening balance, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "opening_kg",
               "kind": "num",
-              "hint": "the Balance figure in the first row of the table, Opening balance. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "received_total_text",
+              "kind": "str",
+              "hint": "the Received figure in the row Total for the month, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "received_total_kg",
               "kind": "num",
-              "hint": "the Received figure in the row Total for the month; a dash or Nil is 0"
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "issued_total_text",
+              "kind": "str",
+              "hint": "the Issued figure in the row Total for the month, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "issued_total_kg",
               "kind": "num",
-              "hint": "the Issued figure in the row Total for the month. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
+            },
+            {
+              "key": "closing_text",
+              "kind": "str",
+              "hint": "the Balance figure in the last row, Closing balance, copied as text exactly as written, with its dot; null if the cell is empty"
             },
             {
               "key": "closing_kg",
               "kind": "num",
-              "hint": "the Balance figure in the last row, Closing balance. Keep the decimal point."
+              "hint": "the same figure as a number; a dash or Nil is 0"
             }
           ],
           "tables": [],
@@ -522,14 +572,14 @@
           },
           "fields": [
             {
+              "key": "place",
+              "kind": "str",
+              "hint": "the place name at the end of the School line, everything after the words Primary School"
+            },
+            {
               "key": "school_code",
               "kind": "code",
               "hint": "the 11 digits after School code, exactly as written"
-            },
-            {
-              "key": "school_code_spaced",
-              "kind": "str",
-              "hint": "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row"
             },
             {
               "key": "challan_number",
@@ -537,9 +587,14 @@
               "hint": "the row Challan number"
             },
             {
+              "key": "net_weight_text",
+              "kind": "str",
+              "hint": "the figure in the row Net weight (kg), copied as text exactly as written, with its dot; null if the cell is empty"
+            },
+            {
               "key": "net_weight_kg",
               "kind": "num",
-              "hint": "the row Net weight (kg). Copy what is written. If it cannot be read, give null. Do not work it out from other figures."
+              "hint": "the same figure as a number; a dash or Nil is 0"
             }
           ],
           "tables": [],
@@ -597,7 +652,7 @@
           "value2": "",
           "other": "",
           "severity": "fail",
-          "calc": "len(if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) != 11 || howmany(fe.items[*].school_code >= 10000000000 && not(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) && not(fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced)) == 0",
+          "calc": "count(sp.items[type=monthly utilisation certificate].type) == 0 || howmany((fe.items[*].school_code >= 10000000000 && fe.items[type=monthly utilisation certificate].school_code >= 10000000000 && fe.items[*].school_code != fe.items[type=monthly utilisation certificate].school_code) || (not(fe.items[*].school_code >= 10000000000 && fe.items[type=monthly utilisation certificate].school_code >= 10000000000) && fe.items[*].place != fe.items[type=monthly utilisation certificate].place)) == 0",
           "key": "k2",
           "label": "K2 Every paper is from this school"
         },
@@ -651,14 +706,14 @@
         {
           "id": "q14",
           "field": "",
-          "op": "equals",
-          "value": "true",
+          "op": "present",
+          "value": "",
           "value2": "",
           "other": "",
           "severity": "flag",
-          "calc": "len(if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) == 11 && howmany(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced)) || (not(fe.items[*].school_code >= 10000000000) && fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced) || (fe.items[*].school_code >= 10000000000 && not(fe.items[*].school_code == if(len(digits(fe.items[type=monthly utilisation certificate].school_code)) == 11, digits(fe.items[type=monthly utilisation certificate].school_code), digits(fe.items[type=monthly utilisation certificate].school_code_spaced))) && not(fe.items[*].school_code_spaced == fe.items[type=monthly utilisation certificate].school_code_spaced))) == fe.count",
-          "key": "code_read",
-          "label": "Every school code was read with its 11 digits"
+          "calc": "fe.count - howmany(fe.items[*].school_code >= 10000000000)",
+          "key": "short_codes",
+          "label": "School codes that came back short of a digit (the place names were compared instead)"
         },
         {
           "id": "q15",
@@ -800,7 +855,7 @@
           "value2": "",
           "other": "",
           "severity": "flag",
-          "calc": "10 - howmany(nm.code_read, nm.days, nm.k8, nm.k9, nm.k10, nm.k11, nm.k12, nm.k13, nm.k15, nm.k16)",
+          "calc": "9 - howmany(nm.days, nm.k8, nm.k9, nm.k10, nm.k11, nm.k12, nm.k13, nm.k15, nm.k16)",
           "key": "look_at",
           "label": "Things to look at"
         },

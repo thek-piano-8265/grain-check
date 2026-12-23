@@ -1,7 +1,7 @@
 """Set 2: 22 new packets, written after version 1 had been run and before version 2 was.
 
 New schools, new numbers, three handwriting fonts not used before, and situations set 1 did not have:
-a 31-day month, a month with no delivery, a wrong total, a missing stock register, two corrections with one set of initials.
+the handwriting version 1 misread (N02, N11), a 31-day month, a month with no delivery, a wrong total, a missing stock register, two corrections with one set of initials.
     python make_set2.py            draw them (cases2/, truth2/)
     python make_set2.py --check    print what rules.py says and write expected2.csv
 """
@@ -38,7 +38,7 @@ def cases():
     B = lambda n, name, seed, ep, eu=0, op=120.0, rec=((3, 300.0),), closed=None, head="": m.base(f"N{n:02d}", name, f"990303{n:02d}{(n * 137) % 1000:03d}", seed, ep, eu, op, rec, closed, head)
     # clean
     add(B(1, GP + "Bairgania", 51, 89, 0, 112.5, ((5, 250.0),), None, "R. Murmu"), "PASS", [], "Everything agrees. A handwriting not used before.", font="Indie")
-    add(B(2, GU + "Pipra", 52, 104, 61, 171.5, ((3, 350.0),), None, "Z. Alam"), "PASS", [], "Two age groups. Half-kilo opening balance.", font="Neucha")
+    add(B(2, GU + "Pipra", 52, 104, 61, 171.5, ((3, 350.0),), None, "Z. Alam"), "PASS", [], "Two age groups. Half-kilo opening balance. The handwriting whose decimal points version 1 lost.", font="Architect")
     c = B(3, GP + "Sahebganj", 53, 77, 0, 66.0, ((6, 250.0),), None, "I. Hembram"); october(c, 77, 0, 353)
     add(c, "PASS", [], "October: 31 days.", font="Patrick")
     c = B(4, GP + "Madhuban", 54, 93, 0, 84.0, ((4, 300.0),), None, "S. Gope")
@@ -50,7 +50,7 @@ def cases():
     c = B(7, GP + "Ghoghardiha", 57, 158, 0, 47.0, ((3, 200.0), (19, 250.0)), None, "P. Tudu"); c["order"] = ["register", "challan", "claim", "challan", "stock"]
     u = round(c["stock"]["used"] * 2) / 2; c["stock"].update(used=u, closing=r2(497 - u)); c["claim"].update(used=u, closing=r2(497 - u))
     add(c, "PASS", [], "Two deliveries, pages shuffled, rice issued to the half kilo.", font="Indie", skew=1.2)
-    c = B(8, GP + "Benipatti", 58, 64, 0, 318.0, (), None, "D. Marandi"); add(c, "PASS", [], "No rice came this month, so there is no challan to ask for.", font="Patrick")
+    c = B(8, GP + "Benipatti", 58, 64, 0, 318.0, (), None, "D. Marandi"); add(c, "PASS", [], "No rice came this month, so there is no challan to ask for.", font="Caveat")
     # one fault each
     c = B(9, GP + "Andhratharhi", 59, 91, 0, 109.0, ((3, 300.0),), None, "K. Mandal"); t = c["register"]["totals"]; t["meals_p"] += 100; t["rice"] = r2(t["rice"] + 10)
     c["stock"].update(used=t["rice"], closing=r2(409 - t["rice"])); c["claim"].update(meals_p=t["meals_p"], used=t["rice"], closing=c["stock"]["closing"])
@@ -59,7 +59,7 @@ def cases():
     for x, y in ((7, 12), (20, 15)): r = d(c, x); r["meals_u"] = r["present_u"] + y; r["rice"] = r2(r["meals_p"] * .1 + r["meals_u"] * .15)
     m.resum(c); add(c, "CHECK", ["K5"], "More meals than children present in classes VI to VIII on 7 and 20 November.", font="Neucha")
     c = B(11, GP + "Khutauna", 61, 97, 0, 94.0, ((3, 300.0),), None, "M. Lakra"); c["claim"].update(used=r2(c["claim"]["used"] + 40), closing=r2(c["claim"]["closing"] - 40))
-    add(c, "CHECK", ["K13"], "The certificate claims 40 kg more rice used than either register.", font="Patrick")
+    add(c, "CHECK", ["K13"], "The certificate claims 40 kg more rice used than either register.", font="Architect")
     c = B(12, GP + "Rajnagar", 62, 121, 0, 58.0, ((3, 200.0), (16, 250.0)), None, "T. Khan"); c["challans"][1].update(kg=300.0, bags=6)
     add(c, "CHECK", ["K12"], "Two deliveries. The second challan says 300 kg, the register 250 kg.", font="Gochi")
     c = B(13, GP + "Jhanjharpur", 63, 86, 0, 90.0, ((4, 250.0),), None, "L. Soy")

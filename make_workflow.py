@@ -28,28 +28,33 @@ def extract(id, title, kind, fields, tables=(), when=None, after=("bk",)):
             "fields": fields, "tables": list(tables), "when": when or is_kind(kind), "onError": RETRY}
 
 
-CODE = [f("school_code", "code", "the 11 digits after School code, exactly as written"),
-        f("school_code_spaced", "str", "the same digits written one by one with a space between them. There are 11. The same digit can come twice in a row")]
+def weight(key, where):
+    """A weight is copied as text first and only then given as a number. Asked for the number straight away, Patram
+    dropped the decimal point in one handwriting (204.2 came back as 2042); copied first, it kept it."""
+    return [f(key.replace("_kg", "_text"), "str", where + ", copied as text exactly as written, with its dot; null if the cell is empty"),
+            f(key, "num", "the same figure as a number; a dash or Nil is 0")]
+
+
+CODE = [f("place", "str", "the place name at the end of the School line, everything after the words Primary School"), f("school_code", "code", "the 11 digits after School code, exactly as written")]
 HEAD = CODE + [f("month", "str", "the month and year after Month")]
-POINT = " Keep the decimal point."
 MEALS = [f("meals_1_to_5", "num", "Meals under Classes I to V; a dash is 0; if a figure is struck out, take the new one"),
          f("meals_6_to_8", "num", "Meals under Classes VI to VIII; a dash is 0")]
 
 claim = extract("xc", "Copy the certificate", CLAIM, HEAD + [
     f("meals_1_to_5", "num", "row 4. " + COPY), f("meals_6_to_8", "num", "row 5; Nil is 0"),
-    f("rice_first_day_kg", "num", "row 6." + POINT), f("rice_received_kg", "num", "row 7; Nil is 0"), f("rice_used_kg", "num", "row 8." + POINT), f("rice_last_day_kg", "num", "row 9." + POINT),
+    *weight("rice_first_day_kg", "the figure in row 6"), *weight("rice_received_kg", "the figure in row 7"), *weight("rice_used_kg", "the figure in row 8"), *weight("rice_last_day_kg", "the figure in row 9"),
     f("signature_present", "bool", "true if there is handwriting on the line after Signature of Head Teacher, false if the line is empty"),
     f("date_signed", "str", "the date written after Date at the bottom; null if that line is empty")])
 
 register = extract("xr", "Copy the meal register", REG, HEAD + [
     f("total_meals_1_to_5", "num", "the Meals figure for Classes I to V in the last row, Total. " + COPY),
     f("total_meals_6_to_8", "num", "the Meals figure for Classes VI to VIII in the Total row; a dash is 0"),
-    f("total_rice_kg", "num", "the Rice used figure in the Total row." + POINT),
+    *weight("total_rice_kg", "the Rice used figure in the Total row"),
     f("figures_changed", "num", "how many daily figures have been struck out or written over; 0 if none"),
     f("changed_with_initials", "num", "how many of those changed figures have initials written beside them; 0 if none"),
     f("figures_covered", "bool", "true if a stain, blur, shadow or tear makes several rows of the table impossible to read"),
     f("note", "str", "any sentence written below the table, copied word for word, leaving out the small printed line at the foot of the page; null if there is none")],
-    [{"key": "days", "hint": "one row for each date in the first column, in order, not the Total row", "columns": [
+    [{"key": "days", "hint": "one row for each date in the first column, in order, from 1 down to the last date above the Total row, which can be 31", "columns": [
         f("date", "num"), f("day", "str", "the Day column of that row"), f("present_1_to_5", "num", "Present under Classes I to V; a dash is 0"), MEALS[0],
         f("present_6_to_8", "num", "Present under Classes VI to VIII; a dash is 0"), MEALS[1], f("remark", "str", "the Remarks column of the same row, null if empty")]}])
 
@@ -60,7 +65,7 @@ adds = {"id": "bq", "title": "Do the days add up?", "after": ["xr"], "type": "ch
 which = {"id": "bk", "title": "Which paper is this?", "after": [], "type": "check", "when": None, "rules": [
     {"id": "bk1", "field": "", "op": "present", "value": "", "value2": "", "other": "", "severity": "flag", "key": "kind", "label": "The kind of paper", "calc": "@item.type"}]}
 
-again = extract("xa", "Read the meals a second time", REG, [], [{"key": "again", "hint": "only the two Meals columns, one row for each date in the first column, not the Total row", "columns": [f("date", "num")] + MEALS[::-1]}],
+again = extract("xa", "Read the meals a second time", REG, [], [{"key": "again", "hint": "only the two Meals columns, one row for each date in the first column, from 1 down to the last date above the Total row, which can be 31", "columns": [f("date", "num")] + MEALS[::-1]}],
                 when={"block": "bq", "field": "adds", "op": "equals", "value": "false"}, after=["bq"])
 
 n = [0]
@@ -85,31 +90,32 @@ days = {"id": "dy", "title": "Do the days hold together?", "after": ["xr", "bq",
     rule("k7", "K7 The days add up to the register's total", "xr.figures_covered || bq.adds || dy.second_reading_adds_up", "flag")]}
 
 stock = extract("xs", "Copy the stock register", STOCK, HEAD + [
-    f("last_page_closing_kg", "num", "the figure on the line above the table, Closing balance on the last page. It may differ from the opening balance." + POINT), f("opening_kg", "num", "the Balance figure in the first row of the table, Opening balance." + POINT),
-    f("received_total_kg", "num", "the Received figure in the row Total for the month; a dash or Nil is 0"), f("issued_total_kg", "num", "the Issued figure in the row Total for the month." + POINT),
-    f("closing_kg", "num", "the Balance figure in the last row, Closing balance." + POINT)])
+    *weight("last_page_closing_kg", "the figure on the line above the table, Closing balance on the last page (it may differ from the opening balance)"),
+    *weight("opening_kg", "the Balance figure in the first row of the table, Opening balance"),
+    *weight("received_total_kg", "the Received figure in the row Total for the month"), *weight("issued_total_kg", "the Issued figure in the row Total for the month"),
+    *weight("closing_kg", "the Balance figure in the last row, Closing balance")])
 
 challan = extract("xd", "Copy the challan", CHALLAN, [
-    *CODE, f("challan_number", "str", "the row Challan number"), f("net_weight_kg", "num", "the row Net weight (kg). " + COPY)])
+    *CODE, f("challan_number", "str", "the row Challan number"), *weight("net_weight_kg", "the figure in the row Net weight (kg)")])
 
 GONE = f"count({PS}) == 0"  # the stock register is not in the packet: K1 says so, the sums stay quiet
 HID = f"howmany({R}.figures_covered) > 0"  # a page nobody can read is not also accused of wrong sums
 NORM = f"(sum({R}.total_meals_1_to_5) * 0.1 + sum({R}.total_meals_6_to_8) * 0.15)"
 near = lambda a, b: f"abs({a} - {b}) <= 0.501"
 
-# The code is read twice in one call. A code with 11 digits is worth 10,000,000,000 or more; a shorter one lost a digit in the reading.
-OWN = f"if(len(digits({C}.school_code)) == 11, digits({C}.school_code), digits({C}.school_code_spaced))"
-FULL, SAME, SAME2 = "fe.items[*].school_code >= 10000000000", f"fe.items[*].school_code == {OWN}", f"fe.items[*].school_code_spaced == {C}.school_code_spaced"
+# A code has 11 digits. When a reading is short of one (Patram sometimes gives 1125 as 125), it proves nothing about the school, so the place names decide.
+FULL, OWN = "fe.items[*].school_code >= 10000000000", f"{C}.school_code >= 10000000000"
+OTHER = f"({FULL} && {OWN} && fe.items[*].school_code != {C}.school_code) || (not({FULL} && {OWN}) && fe.items[*].place != {C}.place)"
 papers = [
     rule("k0", "K0 Patram answered for every paper", f"count({C}.signature_present) >= count({PC}) && count({R}.figures_covered) >= count({PR}) && count({S}.issued_total_kg, {S}.closing_kg) >= count({PS}) && count({D}.challan_number, {D}.net_weight_kg) >= count({PD})", "fail"),
     rule("k1", "K1 Every paper is in the packet", f"count({PC}) > 0 && count({PR}) > 0 && count({PS}) > 0 && (sum({S}.received_total_kg) == 0 || count({PD}) > 0)", "fail"),
-    rule("k2", "K2 Every paper is from this school", f"len({OWN}) != 11 || howmany({FULL} && not({SAME}) && not({SAME2})) == 0", "fail"),
+    rule("k2", "K2 Every paper is from this school", f"count({PC}) == 0 || howmany({OTHER}) == 0", "fail"),
     rule("k3", "K3 Every paper is for this month", f"howmany(fe.items[*].month != {C}.month) == 0", "fail"),
     rule("k4", "K4 The certificate is signed and dated", f"count({PC}) == 0 || (howmany({C}.signature_present) > 0 && count({C}.date_signed) > 0)", "fail"),
     rule("k14", "K14 The meal register can be read", f"count({PR}) == 0 || (howmany({R}.figures_covered) == 0 && count({R}.total_meals_1_to_5) > 0)", "fail")]
 
 numbers = [
-    rule("code_read", "Every school code was read with its 11 digits", f"len({OWN}) == 11 && howmany({SAME} || (not({FULL}) && {SAME2}) || ({FULL} && not({SAME}) && not({SAME2}))) == fe.count", "flag"),
+    rule("short_codes", "School codes that came back short of a digit (the place names were compared instead)", f"fe.count - howmany({FULL})", "flag", "present"),
     rule("days", "K5 K6 K7 The days in the meal register hold together (see that paper above)", f"count({PR}) == 0 || howmany({R}.passed) > 0", "flag"),
     rule("k8", "K8 Meals claimed are the meals in the register", f"{HID} || sum({C}.meals_1_to_5) == sum({R}.total_meals_1_to_5) && sum({C}.meals_6_to_8) == sum({R}.total_meals_6_to_8)", "flag"),
     rule("k9", "K9 Rice used fits the food norm (100 g and 150 g a meal)", f"{HID} || abs({R}.total_rice_kg - {NORM}) <= max(0.501, {NORM} * 0.01)", "flag"),
@@ -124,7 +130,7 @@ numbers = [
 
 answer = [
     rule("send_back", "Reasons to send it back", "5 - howmany(pk.k1, pk.k2, pk.k3, pk.k4, pk.k14)", "flag", "present"),
-    rule("look_at", "Things to look at", "10 - howmany(nm.code_read, nm.days, nm.k8, nm.k9, nm.k10, nm.k11, nm.k12, nm.k13, nm.k15, nm.k16)", "flag", "present"),
+    rule("look_at", "Things to look at", "9 - howmany(nm.days, nm.k8, nm.k9, nm.k10, nm.k11, nm.k12, nm.k13, nm.k15, nm.k16)", "flag", "present"),
     rule("answer", "Answer", 'if(not(pk.k0), "RUN AGAIN", if(an.send_back > 0, "RETURN", if(an.look_at > 0, "CHECK", "PASS")))', "flag", "present")]
 
 

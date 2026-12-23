@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grain Check: do a school's lunch papers agree?</title>
+<meta name="description" content="A BharatGen Playground workflow that reads a school's monthly lunch papers with Patram and tells a Block officer whether they agree. Every recorded run, packet by packet.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Grain Check</h1>
+  <p class="lead">Every month a school in India sends in four papers about its lunches. Grain Check reads all four and says whether they tell the same story.</p>
+  <p class="links"><a href="https://github.com/thek-piano-8265/grain-check/blob/main/workflow/grain_check.json">Workflow file</a> <a href="https://github.com/thek-piano-8265/grain-check">Code and packets</a> <a href="#run">Run it yourself</a></p>
+</header>
+
+<main>
+<section aria-labelledby="h-res">
+  <h2 id="h-res">What happened when we ran it</h2>
+  <p>The answers were written down before the first run. These are first runs, with nothing corrected afterwards.</p>
+  <div class="scroll"><table id="score"></table></div>
+  <p class="small" id="scorenote"></p>
+</section>
+
+<section aria-labelledby="h-pack">
+  <h2 id="h-pack">The packets, one by one</h2>
+  <p>Pick a packet. The page is on the left. On the right is what Patram read and what the rules made of it.</p>
+  <div class="bench">
+    <nav id="list" aria-label="Packets"></nav>
+    <div class="sheet">
+      <div class="tabs" id="tabs" role="group" aria-label="Pages in this packet"></div>
+      <a id="zoom" target="_blank" rel="noopener"><img id="page" alt="" width="1000" height="1414"></a>
+    </div>
+    <article id="case" aria-live="polite"></article>
+  </div>
+</section>
+
+<section aria-labelledby="h-read">
+  <h2 id="h-read">Every figure Patram misread</h2>
+  <p id="readnote"></p>
+  <div class="scroll"><table id="misread"></table></div>
+</section>
+
+<section id="run" aria-labelledby="h-run">
+  <h2 id="h-run">Run it yourself</h2>
+  <ol>
+    <li>Download <a href="https://raw.githubusercontent.com/thek-piano-8265/grain-check/main/workflow/grain_check.json" download>grain_check.json</a> and a packet from the list above.</li>
+    <li>Open the <a href="https://playground.bharatgen.com/vision/studio/build">BharatGen Playground builder</a>, sign in, and import the file.</li>
+    <li>Drop the packet on the first block and press Run it. A packet costs about 30 credits.</li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  <p>Every school, code, name and number here is invented. School codes start with 99, which no state uses. The handwriting is set in open handwriting fonts.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
