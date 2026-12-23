@@ -1,4 +1,4 @@
-"""Score real runs against expected.csv.
+"""Score real runs against expected.csv (set 1) and expected2.csv (set 2).
 
 results/runs.csv has one line per packet and method, typed in from the Playground:
     method,case,outcome,rules,credits
@@ -10,7 +10,8 @@ results/runs.csv has one line per packet and method, typed in from the Playgroun
 import csv, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-EXP = {r["case"]: r for r in csv.DictReader(open(os.path.join(HERE, "expected.csv"), encoding="utf-8"))}
+SETS = {n: {r["case"]: r for r in csv.DictReader(open(os.path.join(HERE, f), encoding="utf-8"))} for n, f in ((1, "expected.csv"), (2, "expected2.csv"))}
+EXP = {**SETS[1], **SETS[2]}
 
 
 def score(rows):
@@ -36,7 +37,7 @@ def show(o):
 
 
 def selftest():
-    rows = [dict(method="t", case=c, outcome=r["expected_outcome"], rules=r["expected_rules"], credits="25") for c, r in EXP.items()]
+    rows = [dict(method="t", case=c, outcome=r["expected_outcome"], rules=r["expected_rules"], credits="25") for c, r in SETS[1].items()]
     s = score(rows)["t"]; assert s["caught"] == (14, 14) and not s["false_flags"] and s["right_answer"] == 22 and s["credits"] == 550
     rows = [dict(x, outcome="PASS", rules="") for x in rows]; s = score(rows)["t"]
     assert s["caught"] == (0, 14) and len(s["silent"]) == 14 and s["right_answer"] == 8 and s["right_reason"] == (0, 14)
@@ -47,7 +48,9 @@ if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest(); sys.exit()
     f = os.path.join(HERE, "results", "runs.csv")
     if not os.path.exists(f): sys.exit("No runs yet. Nothing to score.")
-    rows = list(csv.DictReader(open(f, encoding="utf-8"))); show(score(rows))
-    for m in ("workflow", "baseline"):
-        miss = sorted(set(EXP) - {r["case"] for r in rows if r["method"] == m})
-        if miss: print(f"NOT RUN with {m}: {miss}")
+    rows = list(csv.DictReader(open(f, encoding="utf-8")))
+    for n, exp in SETS.items():
+        mine = [r for r in rows if r["case"] in exp]; print(f"SET {n}, workflow version {n}"); show(score(mine))
+        for m in ("workflow", "baseline"):
+            miss = sorted(set(exp) - {r["case"] for r in mine if r["method"] == m})
+            if miss: print(f"NOT RUN with {m}: {len(miss)} packets, {miss[0]} to {miss[-1]}")
