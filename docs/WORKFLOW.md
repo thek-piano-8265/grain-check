@@ -26,7 +26,7 @@ The model copies. It is never asked whether a packet is all right, so a sentence
 
 | Set 1 showed | Version 2 |
 |---|---|
-| C03, C04: the service was busy and two papers got no answer. Version 1 took silence for an unreadable page and answered RETURN. | Every reading step retries five times. If a paper still has no answer, K0 stops the packet with RUN AGAIN. |
+| C03, C04: we sent packets too fast, the service said "Too many requests", and two papers got no answer. Version 1 took silence for an unreadable page and answered RETURN. | Every reading step retries five times. If a paper still has no answer, K0 stops the packet with RUN AGAIN. |
 | P03, P11: in one handwriting 204.2 was read as 2042. | Each weight is copied as text first, then as a number. |
 | P09, P11: a repeated digit in the school code went missing (1125 read as 125), so a school looked like another school. | A code short of 11 digits proves nothing. The place names decide. |
 | C08: "Sunday" was read one row too low, so 139 Monday lunches looked like Sunday lunches. | The printed Day column is copied too, and a word one row below an empty day is taken for our slip. |

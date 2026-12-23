@@ -3,7 +3,7 @@
     python reading.py            set 1 (cases/), first run
     python reading.py 2          set 2 (cases2/)
 
-Counted apart, never mixed in: papers Patram did not answer for (service busy), and pages we blurred on purpose,
+Counted apart, never mixed in: papers Patram did not answer for (the service said: too many requests), and pages we blurred on purpose,
 where the right reading is "null".
 """
 import csv, glob, json, os, re, sys
@@ -95,5 +95,5 @@ if __name__ == "__main__":
     print(f"{right} of {total} figures and words read as printed ({100 * right / max(total, 1):.2f}%).")
     for r in rows:
         for d in r["diff"]: print(f'  {r["case"]}  {d[0]}, {d[1]}: printed {d[2]!r}, read {d[3]!r}')
-        if r["silent"]: print(f'  {r["case"]}  no answer for: {", ".join(r["silent"])}')
-        if r["blurred"]: b = r["blurred"]; print(f'  {r["case"]}  blurred register, {b["cells"]} cells: {b["null"]} left empty, {b["right"]} read correctly, {len(b["wrong"])} wrong {b["wrong"][:6]}, said covered: {b["said_covered"]}')
+        if r["silent"]: print(f'  {r["case"]}  no answer (too many requests) for: {", ".join(r["silent"])}')
+        if r["blurred"]: b = r["blurred"]; print(f'  {r["case"]}  blurred register, {b["cells"]} cells: {b["null"]} not given, {b["right"]} read correctly, {len(b["wrong"])} wrong {b["wrong"][:6]}, said covered: {b["said_covered"]}')

@@ -44,7 +44,7 @@ def why(rule, items):
         days = [{**q, **{k: v for k, v in again.get(q["date"], {}).items() if v is not None}} for q in days]
     n = lambda v: v or 0
     shut = lambda q: re.search("sunday|holiday|closed", q.get("remark") or "", re.I) or re.match("sun", q.get("day") or "", re.I)
-    if rule == "K0": return "No answer came back for: " + ", ".join(SHORT[i["type"]].lower() for i in items if len(rd.flat(i)) < 14 and i["type"] == rd.REG or i.get("school_code") is None) + ". The service was busy."
+    if rule == "K0": return "No answer came back for: " + ", ".join(SHORT[i["type"]].lower() for i in items if len(rd.flat(i)) < 14 and i["type"] == rd.REG or i.get("school_code") is None) + ". The service said: too many requests."
     if rule == "K1":
         kinds = {i["type"] for i in items}
         gone = [SHORT[k].lower() for k in (rd.CLAIM, rd.REG, rd.STOCK) if k not in kinds]
@@ -69,7 +69,7 @@ def why(rule, items):
         if r.get("total_rice_kg") is None: t.append("the meal register's rice total was not read")
         elif s.get("issued_total_kg") is not None and abs(r["total_rice_kg"] - s["issued_total_kg"]) > .501: t.append(f"used: meal register {kg(r['total_rice_kg'])}, stock register {kg(s['issued_total_kg'])}")
         return "; ".join(t)[:1].upper() + "; ".join(t)[1:] + "."
-    if rule == "K14": return "Rows of the meal register could not be read. They were left empty." if days else "No figures came back for the meal register."
+    if rule == "K14": return f"Patram copied {len(days)} days and marked the page as covered. It gave no figures for the days it could not see." if days else "No figures came back for the meal register."
     if rule == "K15": return f"The note reads: \u201c{next((i['note'] for i in items if i.get('note')), '')}\u201d"
     if rule == "K16": return f"{n(r.get('figures_changed'))} changed, {n(r.get('changed_with_initials'))} with initials."
     if rule == "CODE": return "Codes read: " + ", ".join(f"{SHORT[i['type']].lower()} {i.get('school_code')}" for i in items) + "."

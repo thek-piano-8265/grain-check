@@ -30,8 +30,8 @@ const wrong = all.flatMap((r) => [...r.wrong.map((w) => [r.id, w]), ...(r.blurre
 const right = all.reduce((a, r) => a + r.counted[0], 0), total = all.reduce((a, r) => a + r.counted[1], 0);
 const silent = all.filter((r) => r.read.some((p) => p.silent)), blur = all.filter((r) => r.blurred);
 $("readnote").textContent = `${right.toLocaleString("en")} of ${total.toLocaleString("en")} figures and words came back as printed, ${(100 * right / total).toFixed(2)}%.`
-  + (silent.length ? ` Not counted: papers the busy service never answered for (${silent.map((r) => r.id).join(", ")}).` : "")
-  + (blur.length ? ` Also apart: registers blurred on purpose. There Patram left ${blur.reduce((a, r) => a + r.blurred.null, 0)} of ${blur.reduce((a, r) => a + r.blurred.cells, 0)} figures empty and got ${blur.reduce((a, r) => a + r.blurred.wrong.length, 0)} wrong.` : "");
+  + (silent.length ? ` Not counted: papers that got no answer, because the service said \u201cToo many requests\u201d (${silent.map((r) => r.id).join(", ")}).` : "")
+  + (blur.length ? ` Also apart: registers blurred on purpose. There Patram gave nothing for ${blur.reduce((a, r) => a + r.blurred.null, 0)} of ${blur.reduce((a, r) => a + r.blurred.cells, 0)} figures and got ${blur.reduce((a, r) => a + r.blurred.wrong.length, 0)} wrong.` : "");
 $("misread").append(el("thead", {}, el("tr", {}, ...["Packet", "Paper", "Field", "Printed", "Read"].map((t) => el("th", { scope: "col", textContent: t })))),
   el("tbody", {}, ...wrong.map(([id, w]) => el("tr", {}, el("td", {}, el("a", { href: "#" + id, textContent: id })), el("td", { textContent: w.paper }), el("td", { textContent: label(w.field) }), el("td", { textContent: show(w.printed) }), el("td", { className: "bad", textContent: show(w.read) })))));
 
@@ -45,7 +45,7 @@ const HOLDS = { K1: null, K2: null, K4: "Certificate", K5: "Meal register", K6: 
 function reading(r, i) {
   const p = r.read[i]; if (!p) return [];
   const kids = [el("h4", { textContent: `What Patram read on this page` })];
-  if (p.silent) return [...kids, el("p", { textContent: "Nothing. The service was busy and no answer came back." })];
+  if (p.silent) return [...kids, el("p", { textContent: "Nothing. The service said \u201cToo many requests. Please slow down.\u201d" })];
   const bad = new Map(r.wrong.filter((w) => w.paper === p.paper).map((w) => [w.field, w.printed]));
   const cell = (k, v) => (bad.has(k) ? el("td", { className: "bad", textContent: `${show(v)} (printed: ${show(bad.get(k))})` }) : el("td", { textContent: k.endsWith("remark") && !v ? "" : show(v) }));
   kids.push(el("table", {}, el("tbody", {}, ...Object.entries(p.fields).map(([k, v]) => el("tr", {}, el("th", { scope: "row", textContent: label(k) }), cell(k, v))))));
