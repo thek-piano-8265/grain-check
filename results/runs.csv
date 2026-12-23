@@ -1,0 +1,45 @@
+method,case,outcome,rules,credits
+workflow,C01,PASS,,30
+workflow,C02,PASS,,30
+workflow,C03,RETURN,K8 K9 K12 K13 K14,20
+workflow,C04,RETURN,K8 K9 K12 K13 K14,20
+workflow,C05,PASS,,30
+workflow,C06,PASS,,40
+workflow,C07,PASS,,30
+workflow,C08,CHECK,K6,30
+workflow,P01,CHECK,K5,30
+workflow,P02,CHECK,K11,30
+workflow,P03,CHECK,K10 K11 K13,30
+workflow,P04,CHECK,K6,30
+workflow,P05,CHECK,K12,30
+workflow,P06,CHECK,K8,30
+workflow,P07,CHECK,K9,30
+workflow,P08,RETURN,K2,30
+workflow,P09,RETURN,K1 K2,25
+workflow,P10,RETURN,K7 K8 K13 K14,35
+workflow,P11,RETURN,K2 K9 K11 K15,30
+workflow,P12,RETURN,K4,30
+workflow,P13,RETURN,K3 K7,35
+workflow,P14,CHECK,K16,30
+baseline,C01,PASS,,5
+baseline,C02,PASS,,5
+baseline,C03,PASS,,5
+baseline,C04,PASS,,5
+baseline,C05,PASS,,5
+baseline,C06,PASS,,5
+baseline,C07,PASS,,5
+baseline,C08,PASS,,5
+baseline,P01,PASS,,5
+baseline,P02,PASS,,5
+baseline,P03,PASS,,5
+baseline,P04,PASS,,5
+baseline,P05,PASS,,5
+baseline,P06,PASS,,5
+baseline,P07,PASS,,5
+baseline,P08,PASS,,5
+baseline,P09,PASS,,5
+baseline,P10,PASS,,5
+baseline,P11,PASS,,5
+baseline,P12,PASS,,5
+baseline,P13,PASS,,5
+baseline,P14,PASS,,5

@@ -1,0 +1,197 @@
+[
+  {
+    "run": 1,
+    "file": "C01.pdf",
+    "status": "failed",
+    "error": "This chat has filled the model's context. Compact it to keep going.",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: C01.pdf",
+      "startedAt": 1798062233033,
+      "endedAt": 1798062233847,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062233033,
+          "end": 1798062233636,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062233636,
+          "end": 1798062233847,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "",
+          "retries": 0,
+          "error": "This chat has filled the model's context. Compact it to keep going."
+        }
+      ]
+    }
+  },
+  {
+    "run": 2,
+    "file": "C02.pdf",
+    "status": "failed",
+    "error": "This chat has filled the model's context. Compact it to keep going.",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: C02.pdf",
+      "startedAt": 1798062233034,
+      "endedAt": 1798062233889,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062233034,
+          "end": 1798062233663,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062233663,
+          "end": 1798062233889,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "",
+          "retries": 0,
+          "error": "This chat has filled the model's context. Compact it to keep going."
+        }
+      ]
+    }
+  },
+  {
+    "run": 3,
+    "file": "C03.pdf",
+    "status": "failed",
+    "error": "This chat has filled the model's context. Compact it to keep going.",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: C03.pdf",
+      "startedAt": 1798062233847,
+      "endedAt": 1798062234967,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062233847,
+          "end": 1798062234742,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062234742,
+          "end": 1798062234967,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "",
+          "retries": 0,
+          "error": "This chat has filled the model's context. Compact it to keep going."
+        }
+      ]
+    }
+  },
+  {
+    "run": 4,
+    "file": "C04.pdf",
+    "status": "failed",
+    "error": "This chat has filled the model's context. Compact it to keep going.",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: C04.pdf",
+      "startedAt": 1798062233889,
+      "endedAt": 1798062235080,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062233889,
+          "end": 1798062234863,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062234863,
+          "end": 1798062235080,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "",
+          "retries": 0,
+          "error": "This chat has filled the model's context. Compact it to keep going."
+        }
+      ]
+    }
+  },
+  {
+    "run": 5,
+    "file": "C05.pdf",
+    "status": "failed",
+    "error": "This chat has filled the model's context. Compact it to keep going.",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: C05.pdf",
+      "startedAt": 1798062234967,
+      "endedAt": 1798062236093,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062234967,
+          "end": 1798062235865,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062235865,
+          "end": 1798062236093,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "",
+          "retries": 0,
+          "error": "This chat has filled the model's context. Compact it to keep going."
+        }
+      ]
+    }
+  }
+]

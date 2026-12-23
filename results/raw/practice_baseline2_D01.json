@@ -1,0 +1,52 @@
+[
+  {
+    "run": 1,
+    "file": "D01.pdf",
+    "status": "failed",
+    "error": "String should have at most 4000 characters",
+    "decision": null,
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: D01.pdf",
+      "startedAt": 1798062492394,
+      "endedAt": 1798062500320,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062492394,
+          "end": 1798062494026,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "p1",
+          "title": "Read the pages",
+          "type": "parse",
+          "start": 1798062494026,
+          "end": 1798062499948,
+          "status": "done",
+          "prompt": "",
+          "answer": "*Page 1*\n\n# MONTHLY UTILISATION CERTIFICATE\nSchool meals under PM POSHAN. Form A, to be sent to the Block office by the 5th.\n\nSchool: Govt Primary School, Practice One\nSchool code: 99030300101\n\nMonth: November 2026\nBlock: Saranpur (specimen)\n\n| No. | Item | Figure |\n|---|---|---|\n| 1 | Children enrolled, classes I to V | 76 |\n| 2 | Children enrolled, classes VI to VIII | Nil |\n| 3 | Days on which meals were served | 22 |\n| 4 | Meals served, classes I to V | 1505 |\n| 5 | Meals served, classes VI to VIII | Nil |\n| 6 | Rice in hand on the first day (kg) | 70 |\n| 7 | Rice received in the month (kg) | 200 |\n| 8 | Rice used in the month (kg) | 150.5 |\n| 9 | Rice in hand on the last day (kg) | 119.5 |\n\nI certify that the meals shown above were served to children of this school and that the figures are taken from the Daily Meal Register and the Rice Stock Register.\n\nDate: 01-12-2026\nSignature of Head Teacher: P. Das\n\nSpecimen made for software testing. Not a real school, person or delivery.\n\n---\n\n*Page 2*\n\n# DAILY MEAL REGISTER\nOne line for each day. Write the figures on the day itself.\n\nSchool: Govt Primary School, Practice One\nMonth: November 2026\nSchool code: 99030300101\n\n| Date | Day | Classes I to V | | Classes VI to VIII | | Rice used (kg) | Remarks |\n|---|---|---|---|---|---|---|---|\n| | | Present | Meals | Present | Meals | | |\n| 1 | Sun | - | - | - | - | - | Sunday |\n| 2 | Mon | 67 | 67 | - | - | 6.7 | |\n| 3 | Tue | 74 | 73 | - | - | 7.3 | |\n| 4 | Wed | 69 | 67 | - | - | 6.7 | |\n| 5 | Thu | 66 | 66 | - | - | 6.6 | |\n| 6 | Fri | 67 | 65 | - | - | 6.5 | |\n| 7 | Sat | 71 | 71 | - | - | 7.1 | |\n| 8 | Sun | - | - | - | - | - | Sunday |\n| 9 | Mon | - | - | - | - | - | Holiday |\n| 10 | Tue | - | - | - | - | - | Holiday |\n| 11 | Wed | 71 | 69 | - | - | 6.9 | |\n| 12 | Thu | 74 | 74 | - | - | 7.4 | |\n| 13 | Fri | 67 | 67 | - | - | 6.7 | |\n| 14 | Sat | 74 | 72 | - | - | 7.2 | |\n| 15 | Sun | - | - | - | - | - | Sunday |\n| 16 | Mon | 66 | 66 | - | - | 6.6 | |\n| 17 | Tue | 70 | 69 | - | - | 6.9 | |\n| 18 | Wed | 69 | 69 | - | - | 6.9 | |\n| 19 | Thu | 71 | 71 | - | - | 7.1 | |\n| 20 | Fri | 67 | 67 | - | - | 6.7 | |\n| 21 | Sat | 72 | 72 | - | - | 7.2 | |\n| 22 | Sun | - | - | - | - | - | Sunday |\n| 23 | Mon | 63 | 63 | - | - | 6.3 | |\n| 24 | Tue | - | - | - | - | - | Holiday |\n| 25 | Wed | 71 | 71 | - | - | 7.1 | |\n| 26 | Thu | 69 | 69 | - | - | 6.9 | |\n| 27 | Fri | 64 | 64 | - | - | 6.4 | |\n| 28 | Sat | 70 | 70 | - | - | 7 | |\n| 29 | Sun | - | - | - | - | - | Sunday |\n| 30 | Mon | 63 | 63 | - | - | 6.3 | |\n| Total | | | 1505 | | - | 150.5 | |\n\n---\n\n*Page 3*\n\n# RICE STOCK REGISTER\nAll weights in kilograms.\n\nSchool: Govt Primary School, Practice One\nSchool code: 99030300101\n\nMonth: November 2026\nClosing balance on the last page (31 October): 70\n\n| Date | Particulars | Received | Issued | Balance |\n|---|---|---|---|---|\n| 01-11-2026 | Opening balance | | | 70 |\n| 04-11-2026 | Received, challan DC-411 | 200 | | 270 |\n| 07-11-2026 | Issued to kitchen, week 1 | | 33.11 | 236.89 |\n| 14-11-2026 | Issued to kitchen, week 2 | | 31.61 | 205.28 |\n| 21-11-2026 | Issued to kitchen, week 3 | | 40.64 | 164.64 |\n| 28-11-2026 | Issued to kitchen, week 4 | | 36.12 | 128.52 |\n| 30-11-2026 | Issued to kitchen, week 5 | | 9.02 | 119.5 |\n| Total for the month | | 200 | 150.5 | |\n| Closing balance on 30 November 2026 | | | | 119.5 |\n\nSpecimen made for software testing. Not a real school, person or delivery.\n\n---\n\n*Page 4*\n\n# DELIVERY CHALLAN\nFoodgrain depot to school. School copy.\n\n| | |\n|---|---|\n| Challan number | DC-411 |\n| Date | 04-11-2026 |\n| Delivered to | Govt Primary School, Practice One |\n| School code | 99030300101 |\n| Commodity | Rice |\n| Bags of 50 kg | 4 |\n| Net weight (kg) | 200 |\n\nDepot keeper: B. Nath\n\nReceived for the school: P. Das\n\nSpecimen made for software testing. Not a real school, person or delivery.\n",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062499948,
+          "end": 1798062500320,
+          "status": "error",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.\n\nThe first page is shown as an image. All the pages, as read:\n\n*Page 1*\n\n# MONTHLY UTILISATION CERTIFICATE\nSchool meals under PM POSHAN. Form A, to be sent to the Block office by the 5th.\n\nSchool: Govt Primary School, Practice One\nSchool code: 99030300101\n\nMonth: November 2026\nBlock: Saranpur (specimen)\n\n| No. | Item | Figure |\n|---|---|---|\n| 1 | Children enrolled, classes I to V | 76 |\n| 2 | Children enrolled, classes VI to VIII | Nil |\n| 3 | Days on which meals were served | 22 |\n| 4 | Meals served, classes I to V | 1505 |\n| 5 | Meals served, classes VI to VIII | Nil |\n| 6 | Rice in hand on the first day (kg) | 70 |\n| 7 | Rice received in the month (kg) | 200 |\n| 8 | Rice used in the month (kg) | 150.5 |\n| 9 | Rice in hand on the last day (kg) | 119.5 |\n\nI certify that the meals shown above were served to children of this school and that the figures are taken from the Daily Meal Register and the Rice Stock Register.\n\nDate: 01-12-2026\nSignature of Head Teacher: P. Das\n\nSpecimen made for software testing. Not a real school, person or delivery.\n\n---\n\n*Page 2*\n\n# DAILY MEAL REGISTER\nOne line for each day. Write the figures on the day itself.\n\nSchool: Govt Primary School, Practice One\nMonth: November 2026\nSchool code: 99030300101\n\n| Date | Day | Classes I to V | | Classes VI to VIII | | Rice used (kg) | Remarks |\n|---|---|---|---|---|---|---|---|\n| | | Present | Meals | Present | Meals | | |\n| 1 | Sun | - | - | - | - | - | Sunday |\n| 2 | Mon | 67 | 67 | - | - | 6.7 | |\n| 3 | Tue | 74 | 73 | - | - | 7.3 | |\n| 4 | Wed | 69 | 67 | - | - | 6.7 | |\n| 5 | Thu | 66 | 66 | - | - | 6.6 | |\n| 6 | Fri | 67 | 65 | - | - | 6.5 | |\n| 7 | Sat | 71 | 71 | - | - | 7.1 | |\n| 8 | Sun | - | - | - | - | - | Sunday |\n| 9 | Mon | - | - | - | - | - | Holiday |\n| 10 | Tue | - | - | - | - | - | Holiday |\n| 11 | Wed | 71 | 69 | - | - | 6.9 | |\n| 12 | Thu | 74 | 74 | - | - | 7.4 | |\n| 13 | Fri | 67 | 67 | - | - | 6.7 | |\n| 14 | Sat | 74 | 72 | - | - | 7.2 | |\n| 15 | Sun | - | - | - | - | - | Sunday |\n| 16 | Mon | 66 | 66 | - | - | 6.6 | |\n| 17 | Tue | 70 | 69 | - | - | 6.9 | |\n| 18 | Wed | 69 | 69 | - | - | 6.9 | |\n| 19 | Thu | 71 | 71 | - | - | 7.1 | |\n| 20 | Fri | 67 | 67 | - | - | 6.7 | |\n| 21 | Sat | 72 | 72 | - | - | 7.2 | |\n| 22 | Sun | - | - | - | - | - | Sunday |\n| 23 | Mon | 63 | 63 | - | - | 6.3 | |\n| 24 | Tue | - | - | - | - | - | Holiday |\n| 25 | Wed | 71 | 71 | - | - | 7.1 | |\n| 26 | Thu | 69 | 69 | - | - | 6.9 | |\n| 27 | Fri | 64 | 64 | - | - | 6.4 | |\n| 28 | Sat | 70 | 70 | - | - | 7 | |\n| 29 | Sun | - | - | - | - | - | Sunday |\n| 30 | Mon | 63 | 63 | - | - | 6.3 | |\n| Total | | | 1505 | | - | 150.5 | |\n\n---\n\n*Page 3*\n\n# RICE STOCK REGISTER\nAll weights in kilograms.\n\nSchool: Govt Primary School, Practice One\nSchool code: 99030300101\n\nMonth: November 2026\nClosing balance on the last page (31 October): 70\n\n| Date | Particulars | Received | Issued | Balance |\n|---|---|---|---|---|\n| 01-11-2026 | Opening balance | | | 70 |\n| 04-11-2026 | Received, challan DC-411 | 200 | | 270 |\n| 07-11-2026 | Issued to kitchen, week 1 | | 33.11 | 236.89 |\n| 14-11-2026 | Issued to kitchen, week 2 | | 31.61 | 205.28 |\n| 21-11-2026 | Issued to kitchen, week 3 | | 40.64 | 164.64 |\n| 28-11-2026 | Issued to kitchen, week 4 | | 36.12 | 128.52 |\n| 30-11-2026 | Issued to kitchen, week 5 | | 9.02 | 119.5 |\n| Total for the month | | 200 | 150.5 | |\n| Closing balance on 30 November 2026 | | | | 119.5 |\n\nSpecimen made for software testing. Not a real school, person or delivery.\n\n---\n\n*Page 4*\n\n# DELIVERY CHALLAN\nFoodgrain depot to school. School copy.\n\n| | |\n|---|---|\n| Challan number | DC-411 |\n| Date | 04-11-2026 |\n| Delivered to | Govt Primary School, Practice One |\n| School code | 99030300101 |\n| Commodity | Rice |\n| Bags of 50 kg | 4 |\n| Net weight (kg) | 200 |\n\nDepot keeper: B. Nath\n\nReceived for the school: P. Das\n\nSpecimen made for software testing. Not a real school, person or delivery.\n",
+          "answer": "",
+          "retries": 0,
+          "error": "String should have at most 4000 characters"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": "graincheckreadask",
+  "name": "Grain Check baseline: read then ask",
+  "version": 2,
+  "blocks": [
+    {
+      "id": "d1",
+      "title": "One school's papers for one month",
+      "type": "document",
+      "expected": "a scanned packet of school meal papers",
+      "verify": false,
+      "onMismatch": "stop",
+      "sample": null,
+      "fileName": null,
+      "after": [],
+      "batch": true
+    },
+    {
+      "id": "p1",
+      "title": "Read the pages",
+      "after": [
+        "d1"
+      ],
+      "type": "parse",
+      "doc": "d1",
+      "pages": {
+        "mode": "all",
+        "list": ""
+      },
+      "format": "md",
+      "when": null
+    },
+    {
+      "id": "a1",
+      "title": "Ask for the decision",
+      "after": [
+        "p1"
+      ],
+      "type": "ask",
+      "doc": "d1",
+      "pages": {
+        "mode": "first",
+        "list": ""
+      },
+      "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.\n\nThe first page is shown as an image. All the pages, as read:\n\n{{Read the pages}}",
+      "when": null,
+      "useEarlier": false
+    }
+  ]
+}

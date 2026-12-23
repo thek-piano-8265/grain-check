@@ -1,0 +1,284 @@
+[
+  {
+    "run": 1,
+    "file": "P03.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P03.pdf",
+      "startedAt": 1798062639757,
+      "endedAt": 1798062643685,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062639757,
+          "end": 1798062641937,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062641937,
+          "end": 1798062643685,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, correctly dated November 2026, and signed by the Head Teacher (G. Minz) and Depot Keeper (B. Nath) for Govt Upper Primary School Chandwa.",
+          "retries": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": 2,
+    "file": "P04.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P04.pdf",
+      "startedAt": 1798062639758,
+      "endedAt": 1798062643720,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062639758,
+          "end": 1798062641935,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062641935,
+          "end": 1798062643720,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, correctly dated to November 2026, and signed by the Head Teacher (T. Paswan) and Depot keeper (B. Nath) for Govt Primary School, Simaria.",
+          "retries": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": 3,
+    "file": "P05.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P05.pdf",
+      "startedAt": 1798062643685,
+      "endedAt": 1798062646684,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062643685,
+          "end": 1798062645217,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062645217,
+          "end": 1798062646684,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, legible, and from Govt Primary School, Dighwara for November 2026, with consistent figures across the documents.",
+          "retries": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": 4,
+    "file": "P06.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P06.pdf",
+      "startedAt": 1798062643720,
+      "endedAt": 1798062647021,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062643720,
+          "end": 1798062645287,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062645287,
+          "end": 1798062647021,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, correctly dated November 2026, and signed by the Head Teacher (V. Rai) and Depot Keeper (B. Nath) for Govt Upper Primary School, Garkha.",
+          "retries": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": 5,
+    "file": "P07.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P07.pdf",
+      "startedAt": 1798062646684,
+      "endedAt": 1798062649815,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062646684,
+          "end": 1798062648207,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062648207,
+          "end": 1798062649815,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, correctly dated November 2026, and signed by the Head Teacher (D. Kerketta) and Depot Keeper (B. Nath) for Govt Primary School, Parsa.",
+          "retries": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": 6,
+    "file": "P08.pdf",
+    "status": "done",
+    "error": null,
+    "decision": {
+      "rules": [],
+      "figures": [],
+      "tables": [],
+      "outcome": {
+        "status": "info",
+        "title": "No checks were added",
+        "summary": "The workflow read the page, but nothing was checked. Add a Check block to decide something."
+      }
+    },
+    "facts": {},
+    "skipped": [],
+    "log": {
+      "name": "Workflow: P08.pdf",
+      "startedAt": 1798062647022,
+      "endedAt": 1798062649904,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798062647022,
+          "end": 1798062648214,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "a1",
+          "title": "Ask for the decision",
+          "type": "ask",
+          "start": 1798062648214,
+          "end": 1798062649904,
+          "status": "done",
+          "prompt": "You are a clerk in a Block education office in India. These pages are one school's meal papers for November 2026. Check the packet. Answer with one word on the first line: PASS if everything agrees, CHECK if something does not agree, RETURN if a paper is missing, unsigned, unreadable or from another school or month. Then give your reasons in one or two lines.",
+          "answer": "PASS\nAll three pages (Monthly Utilisation Certificate, Daily Meal Register, and Delivery Challan) are present, correctly dated November 2026, and signed by the Head Teacher (S. Bibi) and Depot Keeper (B. Nath) for Govt Primary School, Amnour East.",
+          "retries": 0
+        }
+      ]
+    }
+  }
+]
