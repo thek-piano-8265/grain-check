@@ -1,0 +1,374 @@
+{
+ "id": "D01",
+ "month": "November 2026",
+ "claim": {
+  "school": "Govt Primary School, Practice One",
+  "code": "99030300101",
+  "month": "November 2026",
+  "enrol_p": 76,
+  "enrol_u": 0,
+  "working_days": 22,
+  "meals_p": 1505,
+  "meals_u": 0,
+  "opening": 70.0,
+  "received": 200.0,
+  "used": 150.5,
+  "closing": 119.5,
+  "signed": true,
+  "signed_on": "01-12-2026",
+  "head": "P. Das"
+ },
+ "register": {
+  "school": "Govt Primary School, Practice One",
+  "code": "99030300101",
+  "month": "November 2026",
+  "rows": [
+   {
+    "date": 1,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 2,
+    "day": "Mon",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 3,
+    "day": "Tue",
+    "present_p": 74,
+    "meals_p": 73,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.3,
+    "remark": ""
+   },
+   {
+    "date": 4,
+    "day": "Wed",
+    "present_p": 69,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 5,
+    "day": "Thu",
+    "present_p": 66,
+    "meals_p": 66,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.6,
+    "remark": ""
+   },
+   {
+    "date": 6,
+    "day": "Fri",
+    "present_p": 67,
+    "meals_p": 65,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.5,
+    "remark": ""
+   },
+   {
+    "date": 7,
+    "day": "Sat",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.1,
+    "remark": ""
+   },
+   {
+    "date": 8,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 9,
+    "day": "Mon",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 10,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 11,
+    "day": "Wed",
+    "present_p": 71,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 12,
+    "day": "Thu",
+    "present_p": 74,
+    "meals_p": 74,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.4,
+    "remark": ""
+   },
+   {
+    "date": 13,
+    "day": "Fri",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 14,
+    "day": "Sat",
+    "present_p": 74,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   },
+   {
+    "date": 15,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 16,
+    "day": "Mon",
+    "present_p": 66,
+    "meals_p": 66,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.6,
+    "remark": ""
+   },
+   {
+    "date": 17,
+    "day": "Tue",
+    "present_p": 70,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 18,
+    "day": "Wed",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 19,
+    "day": "Thu",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.1,
+    "remark": ""
+   },
+   {
+    "date": 20,
+    "day": "Fri",
+    "present_p": 67,
+    "meals_p": 67,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.7,
+    "remark": ""
+   },
+   {
+    "date": 21,
+    "day": "Sat",
+    "present_p": 72,
+    "meals_p": 72,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.2,
+    "remark": ""
+   },
+   {
+    "date": 22,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 23,
+    "day": "Mon",
+    "present_p": 63,
+    "meals_p": 63,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.3,
+    "remark": ""
+   },
+   {
+    "date": 24,
+    "day": "Tue",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Holiday"
+   },
+   {
+    "date": 25,
+    "day": "Wed",
+    "present_p": 71,
+    "meals_p": 71,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.1,
+    "remark": ""
+   },
+   {
+    "date": 26,
+    "day": "Thu",
+    "present_p": 69,
+    "meals_p": 69,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.9,
+    "remark": ""
+   },
+   {
+    "date": 27,
+    "day": "Fri",
+    "present_p": 64,
+    "meals_p": 64,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.4,
+    "remark": ""
+   },
+   {
+    "date": 28,
+    "day": "Sat",
+    "present_p": 70,
+    "meals_p": 70,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 7.0,
+    "remark": ""
+   },
+   {
+    "date": 29,
+    "day": "Sun",
+    "present_p": 0,
+    "meals_p": 0,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 0.0,
+    "remark": "Sunday"
+   },
+   {
+    "date": 30,
+    "day": "Mon",
+    "present_p": 63,
+    "meals_p": 63,
+    "present_u": 0,
+    "meals_u": 0,
+    "rice": 6.3,
+    "remark": ""
+   }
+  ],
+  "totals": {
+   "meals_p": 1505,
+   "meals_u": 0,
+   "rice": 150.5
+  },
+  "corrections": [],
+  "legible": true,
+  "note": ""
+ },
+ "stock": {
+  "school": "Govt Primary School, Practice One",
+  "code": "99030300101",
+  "month": "November 2026",
+  "last_closing": 70.0,
+  "opening": 70.0,
+  "receipts": [
+   {
+    "date": "04-11-2026",
+    "challan": "DC-411",
+    "kg": 200.0
+   }
+  ],
+  "used": 150.5,
+  "closing": 119.5
+ },
+ "challans": [
+  {
+   "no": "DC-411",
+   "date": "04-11-2026",
+   "kg": 200.0,
+   "bags": 4,
+   "school": "Govt Primary School, Practice One",
+   "code": "99030300101",
+   "signed": true
+  }
+ ],
+ "order": [
+  "claim",
+  "register",
+  "stock",
+  "challan"
+ ],
+ "expected": {
+  "outcome": "PASS",
+  "rules": [],
+  "why": "Practice, clean."
+ }
+}
