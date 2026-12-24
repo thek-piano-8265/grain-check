@@ -25,6 +25,12 @@ $("score").append(
   el("tbody", {}, ...lines.map((t, i) => el("tr", {}, el("th", { scope: "row", textContent: t }), ...columns.map((c) => el("td", { textContent: c.cells[i] }))))));
 $("scorenote").textContent = "\u201cOne question\u201d gives Patram the whole packet and asks what a clerk would be asked. Four pages were more than one question could take, so its pages were put side by side, two to a sheet.";
 
+// A set that is written down but not run yet is named, never counted.
+for (const s of window.SETS.filter((s) => !s.rows.some((r) => r.answer))) {
+  $("waiting").hidden = false;
+  $("waiting").textContent = `The workflow file above is ${s.version}, changed after these runs. Its own ${s.rows.length} new packets (${s.rows[0].id} to ${s.rows.at(-1).id}) and their expected answers are in the repository, but our Playground credits ran out before we could run them. We do not know yet whether the changes hold.`;
+}
+
 // Every misread figure.
 const wrong = all.flatMap((r) => [...r.wrong.map((w) => [r.id, w]), ...(r.blurred ? r.blurred.wrong.map((w) => [r.id, { paper: "Meal register, blurred on purpose", ...w }]) : [])]);
 const right = all.reduce((a, r) => a + r.counted[0], 0), total = all.reduce((a, r) => a + r.counted[1], 0);

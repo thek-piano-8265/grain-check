@@ -11,6 +11,10 @@ A BharatGen Playground workflow that reads a school's monthly lunch papers with 
 - `results/` first runs only. `raw/` is what the Playground gave back, untouched. `credits.csv` is the credit counter before and after.
 - `docs/WORKFLOW.md` the blocks, the rules, and what version 2 changed and why.
 
+The recorded runs of set 1 used version 1, `workflow/grain_check_v1.json`. If the results table shows no set 2, it has not been run yet.
+
+Two-page write-up: `docs/grain_check_writeup.pdf`.
+
 ```
 python rules.py        every faulty packet trips its own rule, no clean packet trips any
 python score.py        the results table

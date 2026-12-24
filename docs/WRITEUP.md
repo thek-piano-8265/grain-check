@@ -19,7 +19,7 @@ Patram sorts the pages and copies each paper with its own set of fields. Rules m
 
 ## How we tested it
 
-All packets are invented; school codes start with 99, which no state uses. The faults follow what the auditors reported. For each set, the packets and the answer each should get were committed before the first run (`f59fb40`, `0c0aa58`), and the first answer a packet got is the one we count. In set 1 four packets were turned away at the first step because the service was busy, and were sent again.
+All packets are invented; school codes start with 99, which no state uses. The faults follow what the auditors reported. For each set, the packets and the answer each should get were committed before the first run (`7826dd2`, `e366a50`), and the first answer a packet got is the one we count. In set 1 four packets were turned away at the first step because the service was busy, and were sent again.
 
 The clean packets are not easy ones: a crooked photocopy, shuffled pages, a school shut six days by a flood, a figure struck out and initialled. The comparison is one Chat step with the whole packet and a clerk's question.
 
