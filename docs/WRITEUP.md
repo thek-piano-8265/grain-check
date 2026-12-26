@@ -25,11 +25,11 @@ The clean packets are not easy ones: a crooked photocopy, shuffled pages, a scho
 
 | | Set 1: Version 1 | Set 1: One question | Set 2: Version 2 | Set 2: One question |
 |---|---|---|---|---|
-| Faulty packets stopped | 14 of 14 | 0 of 14 | {{S2_CAUGHT}} | {{S2_BASE}} |
-| The right rule named | 14 of 14 | 0 of 14 | {{S2_REASON}} | {{S2_BASEREASON}} |
-| Honest schools stopped by mistake | 3 of 8 | 0 of 8 | {{S2_FALSE}} | {{S2_BASEFALSE}} |
-| Exactly the answer we wrote down | 18 of 22 | 8 of 22 | {{S2_RIGHT}} | {{S2_BASERIGHT}} |
-| Credits per packet | 30 | 5 | {{S2_CREDITS}} | 5 |
+| Faulty packets stopped | 14 of 14 | 0 of 14 | 14 of 14 | 0 of 14 |
+| The right rule named | 14 of 14 | 0 of 14 | 13 of 14 | 0 of 14 |
+| Honest schools stopped by mistake | 3 of 8 | 0 of 8 | 4 of 8 | 1 of 8 |
+| Exactly the answer we wrote down | 18 of 22 | 8 of 22 | 18 of 22 | 7 of 22 |
+| Credits per packet | 30 | 5 | 31 | 5 |
 
 The single question passed all 28 faulty packets. For one with October's register inside, it wrote "correctly dated to November 2026". The one honest school it stopped is our slip, not the model's: our question said November, and N03 is October's. Asked again with the right month it said PASS, which we did not count. The same model copies well: 3,419 of 3,441 figures and words as printed in set 1 (99.4%), 3,717 of 3,759 in set 2 (98.9%). Copying is what it is good at, so copying is all we ask of it.
 
@@ -40,7 +40,16 @@ The single question passed all 28 faulty packets. For one with October's registe
 - **Lost decimal points.** In one handwriting 204.2 became 2042. Version 2 copies a weight as text before it becomes a number.
 - **A repeated digit went missing** from two school codes. In version 2 a code that is too short decides nothing; the place name does.
 
-{{S2_PARAGRAPH}}
+## What set 2 showed
+
+Version 2 again stopped every faulty packet. It also stopped four honest schools, one more than version 1. Most of our fixes were too narrow.
+
+- **Decimal points still go missing**, even in the text copy: 171.5 came back as 1715. It happened in four packets and two handwritings (N02, N10, N11, N18). N02 was an honest school, and a total there lost a digit too.
+- **A wrong digit is worse than a missing one.** In N01 and N05 one digit of a code was misread. The code had its full length, so an honest school looked like two.
+- **Words slip further than one row.** In N05 a holiday landed two rows low, in N07 one row high. We had allowed for one row low.
+- **Right answer, wrong reason.** N20 has a changed figure without initials. Patram missed it. The packet stopped only because another figure was misread.
+
+What held: short codes settled by place name (N11, N22), and a 31-day month read to its last day (N03). Every paper got an answer, so RUN AGAIN has not been tested.
 
 ![The workflow in the Playground builder](workflow.jpg)
 

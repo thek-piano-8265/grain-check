@@ -1,4 +1,4 @@
-"""docs/WRITEUP.md + results/runs.csv -> docs/grain_check_writeup.pdf (two pages)
+"""docs/writeup_source.md + results/runs.csv -> docs/WRITEUP.md and docs/grain_check_writeup.pdf (two pages)
 
     python make_writeup.py            refuses while set 2 has not been run
     python make_writeup.py --set1     only set 1 has been run; says so
@@ -18,14 +18,14 @@ if full:
              S2_BASE=of(*b["caught"]), S2_BASEFALSE=of(len(b["false_flags"]), b["clean"]), S2_BASERIGHT=of(b["right_answer"], b["run"]))
 para = os.path.join(D, "SET2_PARAGRAPH.md"); v["S2_PARAGRAPH"] = open(para, encoding="utf-8").read().strip() if os.path.exists(para) else "[open]"
 if full and v["S2_PARAGRAPH"] == "[open]": sys.exit("Write docs/SET2_PARAGRAPH.md first: what set 2 showed.")
-s = open(os.path.join(D, "WRITEUP.md"), encoding="utf-8").read()
+s = open(os.path.join(D, "writeup_source.md"), encoding="utf-8").read()
 if one:  # only set 1 has been run: leave the set 2 columns out and say why
     s = "\n".join("|".join(l.split("|")[:4]) + "|" if l.startswith("|") else l for l in s.split("\n"))
     a = "For each set, the packets and the answer each should get were committed before the first run (`7826dd2`, `e366a50`)"; assert a in s
     s = s.replace(a, "The packets and the answer each should get were committed before the first run (`7826dd2`)")
     v["S2_PARAGRAPH"] = "**Version 2 is built but not proven.** Its 22 new packets and their expected answers were committed on 24 December (`e366a50`). Our Playground credits ran out before we could run them, so we do not know yet whether these changes hold."
 s = re.sub(r"\{\{(\w+)\}\}", lambda m: v[m[1]], s)
-if full: open(os.path.join(D, "WRITEUP_final.md"), "w", encoding="utf-8", newline="\n").write(s)
+if full: open(os.path.join(D, "WRITEUP.md"), "w", encoding="utf-8", newline="\n").write(s)
 
 ink = lambda t: re.sub(r"`(.+?)`", r"<code>\1</code>", re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(t, quote=False)))
 out = []
