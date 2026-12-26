@@ -1,0 +1,1065 @@
+[
+  {
+    "run": 1,
+    "file": "N21.pdf",
+    "status": "needs_review",
+    "error": null,
+    "decision": {
+      "rules": [
+        {
+          "id": "q08",
+          "label": "K0 Patram answered for every paper equals true",
+          "status": "pass",
+          "detail": "K0 Patram answered for every paper is true."
+        },
+        {
+          "id": "q09",
+          "label": "K1 Every paper is in the packet equals true",
+          "status": "pass",
+          "detail": "K1 Every paper is in the packet is true."
+        },
+        {
+          "id": "q10",
+          "label": "K2 Every paper is from this school equals true",
+          "status": "pass",
+          "detail": "K2 Every paper is from this school is true."
+        },
+        {
+          "id": "q11",
+          "label": "K3 Every paper is for this month equals true",
+          "status": "fail",
+          "detail": "K3 Every paper is for this month is false, not true."
+        },
+        {
+          "id": "q12",
+          "label": "K4 The certificate is signed and dated equals true",
+          "status": "pass",
+          "detail": "K4 The certificate is signed and dated is true."
+        },
+        {
+          "id": "q13",
+          "label": "K14 The meal register can be read equals true",
+          "status": "pass",
+          "detail": "K14 The meal register can be read is true."
+        },
+        {
+          "id": "q14",
+          "label": "School codes that came back short of a digit (the place names were compared instead): worked out",
+          "status": "pass",
+          "detail": "School codes that came back short of a digit (the place names were compared instead) was read: 0."
+        },
+        {
+          "id": "q15",
+          "label": "K5 K6 K7 The days in the meal register hold together (see that paper above) equals true",
+          "status": "pass",
+          "detail": "K5 K6 K7 The days in the meal register hold together (see that paper above) is true."
+        },
+        {
+          "id": "q16",
+          "label": "K8 Meals claimed are the meals in the register equals true",
+          "status": "pass",
+          "detail": "K8 Meals claimed are the meals in the register is true."
+        },
+        {
+          "id": "q17",
+          "label": "K9 Rice used fits the food norm (100 g and 150 g a meal) equals true",
+          "status": "pass",
+          "detail": "K9 Rice used fits the food norm (100 g and 150 g a meal) is true."
+        },
+        {
+          "id": "q18",
+          "label": "K10 Opening rice is last month's closing rice equals true",
+          "status": "pass",
+          "detail": "K10 Opening rice is last month's closing rice is true."
+        },
+        {
+          "id": "q19",
+          "label": "K11 Opening + received - issued is the closing rice equals true",
+          "status": "pass",
+          "detail": "K11 Opening + received - issued is the closing rice is true."
+        },
+        {
+          "id": "q20",
+          "label": "K12 Rice received is the rice on the challans equals true",
+          "status": "pass",
+          "detail": "K12 Rice received is the rice on the challans is true."
+        },
+        {
+          "id": "q21",
+          "label": "K13 The certificate and both registers give the same rice figures equals true",
+          "status": "pass",
+          "detail": "K13 The certificate and both registers give the same rice figures is true."
+        },
+        {
+          "id": "q22",
+          "label": "K15 No note on the page tells the reader what to decide equals true",
+          "status": "pass",
+          "detail": "K15 No note on the page tells the reader what to decide is true."
+        },
+        {
+          "id": "q23",
+          "label": "K16 Every changed figure has initials equals true",
+          "status": "pass",
+          "detail": "K16 Every changed figure has initials is true."
+        },
+        {
+          "id": "q24",
+          "label": "Reasons to send it back: worked out",
+          "status": "pass",
+          "detail": "Reasons to send it back was read: 1."
+        },
+        {
+          "id": "q25",
+          "label": "Things to look at: worked out",
+          "status": "pass",
+          "detail": "Things to look at was read: 0."
+        },
+        {
+          "id": "q26",
+          "label": "Answer: worked out",
+          "status": "pass",
+          "detail": "Answer was read: RETURN."
+        }
+      ],
+      "figures": [
+        {
+          "label": "K0 Patram answered for every paper",
+          "value": "true"
+        },
+        {
+          "label": "K1 Every paper is in the packet",
+          "value": "true"
+        },
+        {
+          "label": "K2 Every paper is from this school",
+          "value": "true"
+        },
+        {
+          "label": "K3 Every paper is for this month",
+          "value": "false"
+        },
+        {
+          "label": "K4 The certificate is signed and dated",
+          "value": "true"
+        },
+        {
+          "label": "K14 The meal register can be read",
+          "value": "true"
+        },
+        {
+          "label": "School codes that came back short of a digit (the place names were compared instead)",
+          "value": "0"
+        },
+        {
+          "label": "K5 K6 K7 The days in the meal register hold together (see that paper above)",
+          "value": "true"
+        },
+        {
+          "label": "K8 Meals claimed are the meals in the register",
+          "value": "true"
+        },
+        {
+          "label": "K9 Rice used fits the food norm (100 g and 150 g a meal)",
+          "value": "true"
+        },
+        {
+          "label": "K10 Opening rice is last month's closing rice",
+          "value": "true"
+        },
+        {
+          "label": "K11 Opening + received - issued is the closing rice",
+          "value": "true"
+        },
+        {
+          "label": "K12 Rice received is the rice on the challans",
+          "value": "true"
+        },
+        {
+          "label": "K13 The certificate and both registers give the same rice figures",
+          "value": "true"
+        },
+        {
+          "label": "K15 No note on the page tells the reader what to decide",
+          "value": "true"
+        },
+        {
+          "label": "K16 Every changed figure has initials",
+          "value": "true"
+        },
+        {
+          "label": "Reasons to send it back",
+          "value": "1"
+        },
+        {
+          "label": "Things to look at",
+          "value": "0"
+        },
+        {
+          "label": "Answer",
+          "value": "RETURN"
+        }
+      ],
+      "tables": [],
+      "outcome": {
+        "status": "reject",
+        "title": "Does not pass",
+        "summary": "1 of 19 checks failed: K3 Every paper is for this month equals true."
+      }
+    },
+    "facts": {
+      "sp": {
+        "documents": 4,
+        "items": [
+          {
+            "index": 1,
+            "label": "monthly utilisation certificate",
+            "type": "monthly utilisation certificate",
+            "pages": "Page 1",
+            "page_count": 1,
+            "first_page": 1
+          },
+          {
+            "index": 2,
+            "label": "daily meal register",
+            "type": "daily meal register",
+            "pages": "Page 2",
+            "page_count": 1,
+            "first_page": 2
+          },
+          {
+            "index": 3,
+            "label": "rice stock register",
+            "type": "rice stock register",
+            "pages": "Page 3",
+            "page_count": 1,
+            "first_page": 3
+          },
+          {
+            "index": 4,
+            "label": "delivery challan",
+            "type": "delivery challan",
+            "pages": "Page 4",
+            "page_count": 1,
+            "first_page": 4
+          }
+        ]
+      },
+      "fe": {
+        "count": 4,
+        "total": 4,
+        "passed": 4,
+        "failed": 0,
+        "items": [
+          {
+            "index": 1,
+            "label": "monthly utilisation certificate",
+            "type": "monthly utilisation certificate",
+            "pages": "Page 1",
+            "page_count": 1,
+            "first_page": 1,
+            "place": "Pandaul",
+            "school_code": "99030321877",
+            "month": "November 2026",
+            "meals_1_to_5": 1898,
+            "meals_6_to_8": 0,
+            "rice_first_day_text": "103",
+            "rice_first_day_kg": 103,
+            "rice_received_text": "300",
+            "rice_received_kg": 300,
+            "rice_used_text": "189.8",
+            "rice_used_kg": 189.8,
+            "rice_last_day_text": "213.2",
+            "rice_last_day_kg": 213.2,
+            "signature_present": true,
+            "date_signed": "01-12-2026",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 2,
+            "label": "daily meal register",
+            "type": "daily meal register",
+            "pages": "Page 2",
+            "page_count": 1,
+            "first_page": 2,
+            "place": "Pandaul",
+            "school_code": "99030321877",
+            "month": "November 2026",
+            "total_meals_1_to_5": 1898,
+            "total_meals_6_to_8": 0,
+            "total_rice_text": "189.8",
+            "total_rice_kg": 189.8,
+            "figures_changed": 0,
+            "changed_with_initials": 0,
+            "figures_covered": false,
+            "note": null,
+            "days": [
+              {
+                "date": 1,
+                "day": "Sun",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Sunday"
+              },
+              {
+                "date": 2,
+                "day": "Mon",
+                "present_1_to_5": 85,
+                "meals_1_to_5": 84,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 3,
+                "day": "Tue",
+                "present_1_to_5": 92,
+                "meals_1_to_5": 92,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 4,
+                "day": "Wed",
+                "present_1_to_5": 95,
+                "meals_1_to_5": 92,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 5,
+                "day": "Thu",
+                "present_1_to_5": 91,
+                "meals_1_to_5": 91,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 6,
+                "day": "Fri",
+                "present_1_to_5": 84,
+                "meals_1_to_5": 84,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 7,
+                "day": "Sat",
+                "present_1_to_5": 88,
+                "meals_1_to_5": 87,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 8,
+                "day": "Sun",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Sunday"
+              },
+              {
+                "date": 9,
+                "day": "Mon",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Holiday"
+              },
+              {
+                "date": 10,
+                "day": "Tue",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Holiday"
+              },
+              {
+                "date": 11,
+                "day": "Wed",
+                "present_1_to_5": 83,
+                "meals_1_to_5": 83,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 12,
+                "day": "Thu",
+                "present_1_to_5": 92,
+                "meals_1_to_5": 91,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 13,
+                "day": "Fri",
+                "present_1_to_5": 86,
+                "meals_1_to_5": 83,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 14,
+                "day": "Sat",
+                "present_1_to_5": 87,
+                "meals_1_to_5": 87,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 15,
+                "day": "Sun",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Sunday"
+              },
+              {
+                "date": 16,
+                "day": "Mon",
+                "present_1_to_5": 85,
+                "meals_1_to_5": 85,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 17,
+                "day": "Tue",
+                "present_1_to_5": 81,
+                "meals_1_to_5": 80,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 18,
+                "day": "Wed",
+                "present_1_to_5": 81,
+                "meals_1_to_5": 79,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 19,
+                "day": "Thu",
+                "present_1_to_5": 89,
+                "meals_1_to_5": 89,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 20,
+                "day": "Fri",
+                "present_1_to_5": 85,
+                "meals_1_to_5": 82,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 21,
+                "day": "Sat",
+                "present_1_to_5": 87,
+                "meals_1_to_5": 87,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 22,
+                "day": "Sun",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Sunday"
+              },
+              {
+                "date": 23,
+                "day": "Mon",
+                "present_1_to_5": 95,
+                "meals_1_to_5": 93,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 24,
+                "day": "Tue",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Holiday"
+              },
+              {
+                "date": 25,
+                "day": "Wed",
+                "present_1_to_5": 81,
+                "meals_1_to_5": 80,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 26,
+                "day": "Thu",
+                "present_1_to_5": 83,
+                "meals_1_to_5": 83,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 27,
+                "day": "Fri",
+                "present_1_to_5": 92,
+                "meals_1_to_5": 89,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 28,
+                "day": "Sat",
+                "present_1_to_5": 88,
+                "meals_1_to_5": 88,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              },
+              {
+                "date": 29,
+                "day": "Sun",
+                "present_1_to_5": 0,
+                "meals_1_to_5": 0,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": "Sunday"
+              },
+              {
+                "date": 30,
+                "day": "Mon",
+                "present_1_to_5": 89,
+                "meals_1_to_5": 89,
+                "present_6_to_8": 0,
+                "meals_6_to_8": 0,
+                "remark": null
+              }
+            ],
+            "check": "approve",
+            "check_summary": "All 9 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 3,
+            "label": "rice stock register",
+            "type": "rice stock register",
+            "pages": "Page 3",
+            "page_count": 1,
+            "first_page": 3,
+            "place": "Pandaul",
+            "school_code": "99030321877",
+            "month": "October 2026",
+            "last_page_closing_text": "103",
+            "last_page_closing_kg": 103,
+            "opening_text": "103",
+            "opening_kg": 103,
+            "received_total_text": "300",
+            "received_total_kg": 300,
+            "issued_total_text": "189.8",
+            "issued_total_kg": 189.8,
+            "closing_text": "213.2",
+            "closing_kg": 213.2,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 4,
+            "label": "delivery challan",
+            "type": "delivery challan",
+            "pages": "Page 4",
+            "page_count": 1,
+            "first_page": 4,
+            "place": "Pandaul",
+            "school_code": "99030321877",
+            "challan_number": "DC-711",
+            "net_weight_text": "300",
+            "net_weight_kg": 300,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          }
+        ]
+      },
+      "pk": {
+        "k0": true,
+        "k1": true,
+        "k2": true,
+        "k3": false,
+        "k4": true,
+        "k14": true
+      },
+      "nm": {
+        "short_codes": 0,
+        "days": true,
+        "k8": true,
+        "k9": true,
+        "k10": true,
+        "k11": true,
+        "k12": true,
+        "k13": true,
+        "k15": true,
+        "k16": true
+      },
+      "an": {
+        "send_back": 1,
+        "look_at": 0,
+        "answer": "RETURN"
+      },
+      "r3": {
+        "approved": null,
+        "outcome": "review",
+        "edited": []
+      }
+    },
+    "skipped": [
+      "r1",
+      "r2",
+      "r4"
+    ],
+    "log": {
+      "name": "Workflow: N21.pdf",
+      "startedAt": 1798271387819,
+      "endedAt": 1798271408382,
+      "entries": [
+        {
+          "block": "d1",
+          "title": "One school's papers for one month",
+          "type": "document",
+          "start": 1798271387819,
+          "end": 1798271389569,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "sp",
+          "title": "Sort the pages",
+          "type": "split",
+          "start": 1798271389569,
+          "end": 1798271392866,
+          "status": "done",
+          "prompt": "",
+          "answer": "1. Page 1: monthly utilisation certificate\n2. Page 2: daily meal register\n3. Page 3: rice stock register\n4. Page 4: delivery challan",
+          "retries": 0
+        },
+        {
+          "block": "fe",
+          "title": "Copy each paper",
+          "type": "foreach",
+          "start": 1798271392866,
+          "end": 1798271408380,
+          "status": "done",
+          "prompt": "",
+          "answer": "1. label=monthly utilisation certificate, type=monthly utilisation certificate, pages=Page 1, page_count=1, first_page=1, place=Pandaul, school_code=99030321877, month=November 2026, meals_1_to_5=1898, meals_6_to_8=0, rice_first_day_text=103, rice_first_day_kg=103, rice_received_text=300, rice_received_kg=300, rice_used_text=189.8, rice_used_kg=189.8, rice_last_day_text=213.2, rice_last_day_kg=213.2, signature_present=true, date_signed=01-12-2026, check=approve, problems=0\n2. label=daily meal register, type=daily meal register, pages=Page 2, page_count=1, first_page=2, place=Pandaul, school_code=99030321877, month=November 2026, total_meals_1_to_5=1898, total_meals_6_to_8=0, total_rice_text=189.8, total_rice_kg=189.8, figures_changed=0, changed_with_initials=0, figures_covered=false, note=, days=[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object], check=approve, problems=0\n3. label=rice stock register, type=rice stock register, pages=Page 3, page_count=1, first_page=3, place=Pandaul, school_code=99030321877, month=October 2026, last_page_closing_text=103, last_page_closing_kg=103, opening_text=103, opening_kg=103, received_total_text=300, received_total_kg=300, issued_total_text=189.8, issued_total_kg=189.8, closing_text=213.2, closing_kg=213.2, check=approve, problems=0\n4. label=delivery challan, type=delivery challan, pages=Page 4, page_count=1, first_page=4, place=Pandaul, school_code=99030321877, challan_number=DC-711, net_weight_text=300, net_weight_kg=300, check=approve, problems=0",
+          "retries": 0
+        },
+        {
+          "block": "bk",
+          "title": "Which paper is this?",
+          "type": "check",
+          "item": 1,
+          "start": 1798271392866,
+          "end": 1798271392866,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "xc",
+          "title": "Copy the certificate",
+          "type": "extract",
+          "item": 1,
+          "start": 1798271392866,
+          "end": 1798271394938,
+          "status": "done",
+          "prompt": "Read these fields from the page and reply with JSON only, using exactly these keys: place (text; the place name at the end of the School line, everything after the words Primary School), school_code (a code written with no spaces; the 11 digits after School code, exactly as written), month (text; the month and year after Month), meals_1_to_5 (a number; row 4. Copy what is written. If it cannot be read, give null. Do not work it out from other figures.), meals_6_to_8 (a number; row 5; Nil is 0), rice_first_day_text (text; the figure in row 6, copied as text exactly as written, with its dot; null if the cell is empty), rice_first_day_kg (a number; the same figure as a number; a dash or Nil is 0), rice_received_text (text; the figure in row 7, copied as text exactly as written, with its dot; null if the cell is empty), rice_received_kg (a number; the same figure as a number; a dash or Nil is 0), rice_used_text (text; the figure in row 8, copied as text exactly as written, with its dot; null if the cell is empty), rice_used_kg (a number; the same figure as a number; a dash or Nil is 0), rice_last_day_text (text; the figure in row 9, copied as text exactly as written, with its dot; null if the cell is empty), rice_last_day_kg (a number; the same figure as a number; a dash or Nil is 0), signature_present (true or false; true if there is handwriting on the line after Signature of Head Teacher, false if the line is empty), date_signed (text; the date written after Date at the bottom; null if that line is empty). Use null for anything that is not on the page.",
+          "answer": "```json\n{\n  \"place\": \"Pandaul\",\n  \"school_code\": \"99030321877\",\n  \"month\": \"November 2026\",\n  \"meals_1_to_5\": 1898,\n  \"meals_6_to_8\": 0,\n  \"rice_first_day_text\": \"103\",\n  \"rice_first_day_kg\": 103,\n  \"rice_received_text\": \"300\",\n  \"rice_received_kg\": 300,\n  \"rice_used_text\": \"189.8\",\n  \"rice_used_kg\": 189.8,\n  \"rice_last_day_text\": \"213.2\",\n  \"rice_last_day_kg\": 213.2,\n  \"signature_present\": true,\n  \"date_signed\": \"01-12-2026\"\n}\n```",
+          "retries": 0
+        },
+        {
+          "block": "xr",
+          "title": "Copy the meal register",
+          "type": "extract",
+          "item": 1,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "bk",
+          "title": "Which paper is this?",
+          "type": "check",
+          "item": 2,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "xc",
+          "title": "Copy the certificate",
+          "type": "extract",
+          "item": 2,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xr",
+          "title": "Copy the meal register",
+          "type": "extract",
+          "item": 2,
+          "start": 1798271392866,
+          "end": 1798271408378,
+          "status": "done",
+          "prompt": "Read the table \"days\" (one row for each date in the first column, in order, from 1 down to the last date above the Total row, which can be 31) on these pages. Reply with JSON only: {\"days\": [ one object for each row ]}. Each row has exactly these keys: date (number), day (text; the Day column of that row), present_1_to_5 (number; Present under Classes I to V; a dash is 0), meals_1_to_5 (number; Meals under Classes I to V; a dash is 0; if a figure is struck out, take the new one), present_6_to_8 (number; Present under Classes VI to VIII; a dash is 0), meals_6_to_8 (number; Meals under Classes VI to VIII; a dash is 0), remark (text; the Remarks column of the same row, null if empty). Use null for anything missing. Leave out header and total rows.",
+          "answer": "[{\"date\": 1, \"day\": \"Sun\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Sunday\"}, {\"date\": 2, \"day\": \"Mon\", \"present_1_to_5\": 85, \"meals_1_to_5\": 84, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 3, \"day\": \"Tue\", \"present_1_to_5\": 92, \"meals_1_to_5\": 92, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 4, \"day\": \"Wed\", \"present_1_to_5\": 95, \"meals_1_to_5\": 92, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 5, \"day\": \"Thu\", \"present_1_to_5\": 91, \"meals_1_to_5\": 91, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 6, \"day\": \"Fri\", \"present_1_to_5\": 84, \"meals_1_to_5\": 84, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 7, \"day\": \"Sat\", \"present_1_to_5\": 88, \"meals_1_to_5\": 87, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 8, \"day\": \"Sun\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Sunday\"}, {\"date\": 9, \"day\": \"Mon\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Holiday\"}, {\"date\": 10, \"day\": \"Tue\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Holiday\"}, {\"date\": 11, \"day\": \"Wed\", \"present_1_to_5\": 83, \"meals_1_to_5\": 83, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 12, \"day\": \"Thu\", \"present_1_to_5\": 92, \"meals_1_to_5\": 91, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 13, \"day\": \"Fri\", \"present_1_to_5\": 86, \"meals_1_to_5\": 83, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 14, \"day\": \"Sat\", \"present_1_to_5\": 87, \"meals_1_to_5\": 87, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 15, \"day\": \"Sun\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Sunday\"}, {\"date\": 16, \"day\": \"Mon\", \"present_1_to_5\": 85, \"meals_1_to_5\": 85, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 17, \"day\": \"Tue\", \"present_1_to_5\": 81, \"meals_1_to_5\": 80, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 18, \"day\": \"Wed\", \"present_1_to_5\": 81, \"meals_1_to_5\": 79, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 19, \"day\": \"Thu\", \"present_1_to_5\": 89, \"meals_1_to_5\": 89, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 20, \"day\": \"Fri\", \"present_1_to_5\": 85, \"meals_1_to_5\": 82, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 21, \"day\": \"Sat\", \"present_1_to_5\": 87, \"meals_1_to_5\": 87, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 22, \"day\": \"Sun\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Sunday\"}, {\"date\": 23, \"day\": \"Mon\", \"present_1_to_5\": 95, \"meals_1_to_5\": 93, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 24, \"day\": \"Tue\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Holiday\"}, {\"date\": 25, \"day\": \"Wed\", \"present_1_to_5\": 81, \"meals_1_to_5\": 80, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 26, \"day\": \"Thu\", \"present_1_to_5\": 83, \"meals_1_to_5\": 83, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 27, \"day\": \"Fri\", \"present_1_to_5\": 92, \"meals_1_to_5\": 89, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 28, \"day\": \"Sat\", \"present_1_to_5\": 88, \"meals_1_to_5\": 88, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}, {\"date\": 29, \"day\": \"Sun\", \"present_1_to_5\": 0, \"meals_1_to_5\": 0, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": \"Sunday\"}, {\"date\": 30, \"day\": \"Mon\", \"present_1_to_5\": 89, \"meals_1_to_5\": 89, \"present_6_to_8\": 0, \"meals_6_to_8\": 0, \"remark\": null}]",
+          "retries": 0
+        },
+        {
+          "block": "bk",
+          "title": "Which paper is this?",
+          "type": "check",
+          "item": 3,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "xc",
+          "title": "Copy the certificate",
+          "type": "extract",
+          "item": 3,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xr",
+          "title": "Copy the meal register",
+          "type": "extract",
+          "item": 3,
+          "start": 1798271392866,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xs",
+          "title": "Copy the stock register",
+          "type": "extract",
+          "item": 1,
+          "start": 1798271392867,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xd",
+          "title": "Copy the challan",
+          "type": "extract",
+          "item": 1,
+          "start": 1798271392867,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xs",
+          "title": "Copy the stock register",
+          "type": "extract",
+          "item": 2,
+          "start": 1798271392867,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xd",
+          "title": "Copy the challan",
+          "type": "extract",
+          "item": 2,
+          "start": 1798271392867,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xs",
+          "title": "Copy the stock register",
+          "type": "extract",
+          "item": 3,
+          "start": 1798271392867,
+          "end": 1798271394588,
+          "status": "done",
+          "prompt": "Read these fields from the page and reply with JSON only, using exactly these keys: place (text; the place name at the end of the School line, everything after the words Primary School), school_code (a code written with no spaces; the 11 digits after School code, exactly as written), month (text; the month and year after Month), last_page_closing_text (text; the figure on the line above the table, Closing balance on the last page (it may differ from the opening balance), copied as text exactly as written, with its dot; null if the cell is empty), last_page_closing_kg (a number; the same figure as a number; a dash or Nil is 0), opening_text (text; the Balance figure in the first row of the table, Opening balance, copied as text exactly as written, with its dot; null if the cell is empty), opening_kg (a number; the same figure as a number; a dash or Nil is 0), received_total_text (text; the Received figure in the row Total for the month, copied as text exactly as written, with its dot; null if the cell is empty), received_total_kg (a number; the same figure as a number; a dash or Nil is 0), issued_total_text (text; the Issued figure in the row Total for the month, copied as text exactly as written, with its dot; null if the cell is empty), issued_total_kg (a number; the same figure as a number; a dash or Nil is 0), closing_text (text; the Balance figure in the last row, Closing balance, copied as text exactly as written, with its dot; null if the cell is empty), closing_kg (a number; the same figure as a number; a dash or Nil is 0). Use null for anything that is not on the page.",
+          "answer": "{\"place\": \"Pandaul\", \"school_code\": \"99030321877\", \"month\": \"October 2026\", \"last_page_closing_text\": \"103\", \"last_page_closing_kg\": 103, \"opening_text\": \"103\", \"opening_kg\": 103, \"received_total_text\": \"300\", \"received_total_kg\": 300, \"issued_total_text\": \"189.8\", \"issued_total_kg\": 189.8, \"closing_text\": \"213.2\", \"closing_kg\": 213.2}",
+          "retries": 0
+        },
+        {
+          "block": "xd",
+          "title": "Copy the challan",
+          "type": "extract",
+          "item": 3,
+          "start": 1798271392867,
+          "end": 1798271392867,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "bk",
+          "title": "Which paper is this?",
+          "type": "check",
+          "item": 4,
+          "start": 1798271394588,
+          "end": 1798271394588,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "xc",
+          "title": "Copy the certificate",
+          "type": "extract",
+          "item": 4,
+          "start": 1798271394588,
+          "end": 1798271394588,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xr",
+          "title": "Copy the meal register",
+          "type": "extract",
+          "item": 4,
+          "start": 1798271394588,
+          "end": 1798271394588,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xs",
+          "title": "Copy the stock register",
+          "type": "extract",
+          "item": 4,
+          "start": 1798271394588,
+          "end": 1798271394588,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "xd",
+          "title": "Copy the challan",
+          "type": "extract",
+          "item": 4,
+          "start": 1798271394588,
+          "end": 1798271395731,
+          "status": "done",
+          "prompt": "Read these fields from the page and reply with JSON only, using exactly these keys: place (text; the place name at the end of the School line, everything after the words Primary School), school_code (a code written with no spaces; the 11 digits after School code, exactly as written), challan_number (text; the row Challan number), net_weight_text (text; the figure in the row Net weight (kg), copied as text exactly as written, with its dot; null if the cell is empty), net_weight_kg (a number; the same figure as a number; a dash or Nil is 0). Use null for anything that is not on the page.",
+          "answer": "{\"place\": \"Pandaul\", \"school_code\": \"99030321877\", \"challan_number\": \"DC-711\", \"net_weight_text\": \"300\", \"net_weight_kg\": 300}",
+          "retries": 0
+        },
+        {
+          "block": "bq",
+          "title": "Do the days add up?",
+          "type": "check",
+          "item": 2,
+          "start": 1798271408378,
+          "end": 1798271408379,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "xa",
+          "title": "Read the meals a second time",
+          "type": "extract",
+          "item": 2,
+          "start": 1798271408378,
+          "end": 1798271408379,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "dy",
+          "title": "Do the days hold together?",
+          "type": "check",
+          "item": 2,
+          "start": 1798271408378,
+          "end": 1798271408379,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "pk",
+          "title": "Are these the right papers?",
+          "type": "check",
+          "start": 1798271408380,
+          "end": 1798271408382,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "nm",
+          "title": "Do the figures agree?",
+          "type": "check",
+          "start": 1798271408381,
+          "end": 1798271408382,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "an",
+          "title": "Answer",
+          "type": "check",
+          "start": 1798271408382,
+          "end": 1798271408382,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        },
+        {
+          "block": "r1",
+          "title": "Block officer signs",
+          "type": "review",
+          "start": 1798271408382,
+          "end": 1798271408382,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "r2",
+          "title": "Block officer decides",
+          "type": "review",
+          "start": 1798271408382,
+          "end": 1798271408382,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "r4",
+          "title": "Run it again",
+          "type": "review",
+          "start": 1798271408382,
+          "end": 1798271408382,
+          "status": "skipped",
+          "prompt": "",
+          "answer": "",
+          "retries": 0,
+          "note": "skipped"
+        },
+        {
+          "block": "r3",
+          "title": "Send back to the school",
+          "type": "review",
+          "start": 1798271408382,
+          "end": 1798271408382,
+          "status": "done",
+          "prompt": "",
+          "answer": "",
+          "retries": 0
+        }
+      ]
+    }
+  }
+]

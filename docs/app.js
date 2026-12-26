@@ -23,7 +23,7 @@ const lines = ["Faulty packets stopped", "Stopped for the right reason", "Clean 
 $("score").append(
   el("thead", {}, el("tr", {}, el("td"), ...columns.map((c) => el("th", { scope: "col" }, c.name, el("br"), `packets ${c.set.ran[0].id} to ${c.set.ran.at(-1).id}`)))),
   el("tbody", {}, ...lines.map((t, i) => el("tr", {}, el("th", { scope: "row", textContent: t }), ...columns.map((c) => el("td", { textContent: c.cells[i] }))))));
-$("scorenote").textContent = "\u201cOne question\u201d gives Patram the whole packet and asks what a clerk would be asked. Four pages were more than one question could take, so its pages were put side by side, two to a sheet.";
+$("scorenote").textContent = "\u201cOne question\u201d gives Patram the whole packet and asks what a clerk would be asked. Four pages were more than one question could take, so its pages were put side by side, two to a sheet. It stopped one clean packet, N03, because our question said November and that packet is October\u2019s. Asked again with the right month it said PASS. We kept the first answer in the count.";
 
 // A set that is written down but not run yet is named, never counted.
 for (const s of window.SETS.filter((s) => !s.rows.some((r) => r.answer))) {

@@ -113,7 +113,7 @@ def pictures(folder, case):
 
 if __name__ == "__main__":
     img = "--no-images" not in sys.argv
-    data = [build("1", "version 1", "runs.csv", img), build("2", "version 2", "runs2.csv", img)]
+    data = [build("1", "version 1", "runs.csv", img), build("2", "version 2", "runs.csv", img)]
     with open(os.path.join(DOCS, "data.js"), "w", encoding="utf-8", newline="\n") as g: g.write("window.SETS = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     for s in data:
         ran = [r for r in s["rows"] if "answer" in r]

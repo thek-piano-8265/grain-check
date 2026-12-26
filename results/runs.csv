@@ -43,3 +43,47 @@ baseline,P11,PASS,,5
 baseline,P12,PASS,,5
 baseline,P13,PASS,,5
 baseline,P14,PASS,,5
+workflow,N01,RETURN,K2,30
+workflow,N02,CHECK,K7 K9 K11,35
+workflow,N03,PASS,,30
+workflow,N04,PASS,,30
+workflow,N05,RETURN,K2 K6,30
+workflow,N06,PASS,,30
+workflow,N07,CHECK,K6,40
+workflow,N08,PASS,,25
+workflow,N09,CHECK,K7,35
+workflow,N10,CHECK,K5 K11,30
+workflow,N11,CHECK,K9 K13,30
+workflow,N12,CHECK,K12,40
+workflow,N13,CHECK,K6,30
+workflow,N14,CHECK,K8,30
+workflow,N15,CHECK,K11,30
+workflow,N16,RETURN,K2,30
+workflow,N17,RETURN,K1,25
+workflow,N18,RETURN,K4 K11,30
+workflow,N19,RETURN,K14,35
+workflow,N20,CHECK,K5 K7,35
+workflow,N21,RETURN,K3,30
+workflow,N22,CHECK,K10,30
+baseline,N01,PASS,,5
+baseline,N02,PASS,,5
+baseline,N03,CHECK,,5
+baseline,N04,PASS,,5
+baseline,N05,PASS,,5
+baseline,N06,PASS,,5
+baseline,N07,PASS,,5
+baseline,N08,PASS,,5
+baseline,N09,PASS,,5
+baseline,N10,PASS,,5
+baseline,N11,PASS,,5
+baseline,N12,PASS,,5
+baseline,N13,PASS,,5
+baseline,N14,PASS,,5
+baseline,N15,PASS,,5
+baseline,N16,PASS,,5
+baseline,N17,PASS,,5
+baseline,N18,PASS,,5
+baseline,N19,PASS,,5
+baseline,N20,PASS,,5
+baseline,N21,PASS,,5
+baseline,N22,PASS,,5
